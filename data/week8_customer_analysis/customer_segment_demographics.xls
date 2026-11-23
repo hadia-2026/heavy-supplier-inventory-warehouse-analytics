@@ -1,0 +1,10 @@
+customer_segment,customer_type,customer_type_share_percent,industry_segment,industry_share_percent,region,region_share_percent
+At Risk High Spend,Corporate,25.0,Rental,25.0,South,36.11111111111111
+At Risk High Value,Corporate,22.22222222222222,Infrastructure,22.22222222222222,South,33.33333333333333
+At Risk Loyal,Government,27.27272727272727,Logistics,24.242424242424242,West,33.33333333333333
+Champions,Dealer,23.300970873786408,Manufacturing,22.330097087378643,South,30.097087378640776
+High-Value Active,Fleet Owner,23.333333333333332,Mining,33.33333333333333,South,36.666666666666664
+Low Engagement,Corporate,24.742268041237114,Logistics,24.742268041237114,South,36.08247422680412
+Loyal Customers,Government,27.27272727272727,Logistics,30.303030303030305,West,42.42424242424242
+Recent Customers,Fleet Owner,30.76923076923077,Construction,28.205128205128204,West,30.76923076923077
+Regular Customers,Government,31.25,Construction,25.0,West,35.41666666666667

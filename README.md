@@ -116,137 +116,76 @@ This project follows the 12-week CadetX Data Science roadmap.
 
 \## Current Progress
 
+The project has currently completed Week 8 — Customer Analytics & RFM Segmentation.
 
+Week 8 focused on customer purchasing behaviour, value, segmentation, retention priorities, and customer strategy development.
 
-The project has currently completed \*\*Week 7 — Supplier Reliability \& Risk\*\*.
+Week 8 — Customer Analytics & RFM Segmentation
 
+Key work completed:
 
+Built a customer-level RFM analytical base using delivered sales orders.
 
-Weeks 1–6 established the data foundation and completed the core product, inventory, and warehouse analysis.
+Calculated Recency, Frequency, and Monetary metrics for all 500 customers.
 
+Created quartile-based RFM scores.
 
+Segmented customers into nine behavioural groups.
 
-Week 7 extends the project into supplier performance, sourcing dependency, supplier criticality, lead-time analysis, and relative supplier-risk benchmarking.
+Analysed customer segment size, value, activity, and revenue contribution.
 
+Profiled customer segments by customer type, industry, and region.
 
+Measured customer revenue concentration.
 
-\---
+Identified high-value at-risk customer groups.
 
+Created segment-specific retention and engagement strategies.
 
+Week 8 Key Findings
 
-\## Week 7 — Supplier Reliability \& Risk
+Champions are the strongest customer segment and contribute approximately 25.17% of total customer revenue.
 
+At Risk High Value customers contribute approximately 19.30% of total revenue and represent the highest retention priority.
 
+At Risk High Spend and At Risk Loyal customers also represent important re-engagement opportunities.
 
-\### Work Completed
+The main at-risk segments together account for approximately one-third of total customer revenue.
 
+Customer revenue is broadly distributed across the customer base rather than concentrated in a small number of customers.
 
+RFM behaviour provides a stronger basis for customer segmentation than demographic characteristics alone.
 
-\- Rebuilt and validated supplier delivery-performance metrics.
+Week 8 Outputs
 
-\- Measured supplier procurement contribution.
+Week 8 analysis outputs are stored in:
 
-\- Analysed overall supplier concentration.
-
-\- Evaluated product-level supplier dependency.
-
-\- Evaluated category-level supplier dependency.
-
-\- Analysed supplier exposure to High-criticality products.
-
-\- Compared stated supplier lead times with actual procurement lead times.
-
-\- Evaluated supplier on-time delivery, late deliveries, cancellations, and average delay.
-
-\- Compared supplier master reliability scores with observed operational performance.
-
-\- Created a transparent quartile-based relative supplier-risk benchmark.
-
-\- Identified supplier monitoring priorities and sourcing recommendations.
-
-
-
-\### Key Findings
-
-
-
-\- Procurement value is highly balanced across all 8 suppliers.
-
-\- All 30 products are sourced from all 8 suppliers.
-
-\- All 15 product categories are sourced from all 8 suppliers.
-
-\- Product- and category-level supplier concentration is low.
-
-\- Approximately 94% of each supplier's procurement value is associated with High-criticality products.
-
-\- Supplier lead times closely align with observed procurement lead times.
-
-\- Supplier operational performance is relatively similar across the supplier base.
-
-\- Shanghai Distributor Supplies has the highest relative operational risk signal count.
-
-\- Hangzhou OEM Supplies shows the next-highest relative risk signals.
-
-\- The supplier master reliability score does not consistently align with observed delivery performance.
-
-\- Current sourcing is already highly diversified, so aggressive supplier diversification is not required.
-
-
-
-\### Week 7 Outputs
-
-
-
-Week 7 analysis outputs are stored in:
-
-
-
-`data/week7\_supplier\_analysis/`
-
-
+data/week8_customer_analysis/
 
 Files include:
 
+customer_rfm_segments.csv
 
+customer_segment_counts.csv
 
-\- `supplier\_delivery\_performance.csv`
+customer_segment_profile.csv
 
-\- `supplier\_procurement\_contribution.csv`
+customer_segment_demographics.csv
 
-\- `product\_supplier\_dependency.csv`
+customer_value_ranking.csv
 
-\- `category\_supplier\_dependency.csv`
+customer_retention_priority.csv
 
-\- `supplier\_criticality\_analysis.csv`
+customer_retention_summary.csv
 
-\- `supplier\_lead\_time\_performance.csv`
-
-\- `supplier\_risk\_summary.csv`
-
-\- `supplier\_monitoring.csv`
-
-
+customer_segment_strategy.csv
 
 Notebook:
 
+notebooks/08_customer_rfm_segmentation.ipynb
 
-
-`notebooks/07\_supplier\_reliability\_risk.ipynb`
-
-
-
-\---
-
-
-
-\## Next Step
-
-
+Next Step
 
 The project will continue with:
 
-
-
-\*\*Week 8 — Customer Analytics \& RFM Segmentation\*\*
-
+Week 9 — Predictive Analytics: Demand Forecasting, Stockout & Reorder Prediction

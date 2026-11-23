@@ -1,0 +1,10 @@
+customer_segment,customer_count,avg_recency_days,avg_frequency,avg_monetary,revenue_share_percent,recommended_strategy
+At Risk High Spend,36,103.72222222222223,32.55555555555556,64270726.24444445,7.909163483957621,Win-back campaigns focused on high-value purchasing
+At Risk High Value,81,92.1604938271605,41.49382716049383,69686231.1308642,19.29509140945228,Immediate re-engagement and personalized retention offers
+At Risk Loyal,33,95.27272727272727,37.75757575757576,51115299.696969695,5.766067150682326,Reactivation campaigns and relationship follow-up
+Champions,103,22.864077669902912,41.980582524271846,71484418.13980582,25.16885482103513,"Retain, reward, and prioritize for premium service"
+High-Value Active,30,22.966666666666665,32.666666666666664,62553696.66,6.414888009928155,Maintain engagement and increase purchase frequency
+Low Engagement,97,111.91752577319588,30.742268041237114,46570711.23505155,15.441854261476129,Low-cost engagement and selective reactivation
+Loyal Customers,33,20.393939393939394,38.81818181818182,53592529.15151515,6.045511298857868,Strengthen loyalty and encourage higher-value purchases
+Recent Customers,39,9.64102564102564,31.0,47974249.625641026,6.395693487085315,Nurture early relationship and encourage repeat purchases
+Regular Customers,48,34.854166666666664,30.791666666666668,46092567.72083333,7.562876077525174,Encourage higher frequency and value through targeted offers

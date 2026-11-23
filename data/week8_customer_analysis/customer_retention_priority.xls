@@ -1,0 +1,151 @@
+customer_id,last_order_date,first_order_date,frequency,monetary,avg_order_value,recency_days,customer_type,industry_segment,region,payment_terms,customer_rating,R_score,F_score,M_score,RFM_code,RFM_total_score,customer_segment,retention_priority
+C0002,2024-09-07,2019-01-24,51,71712838.0,1406134.0784313725,116,Fleet Owner,Manufacturing,South,Advance,2,1,4,4,144,9,At Risk High Value,High Priority
+C0003,2024-10-30,2019-04-05,38,44728031.8,1177053.4684210524,63,Government,Logistics,West,Net 30,2,2,3,1,231,6,At Risk Loyal,Medium Priority
+C0005,2024-10-04,2019-02-28,45,74996415.4,1666587.008888889,89,Dealer,Construction,West,Net 30,2,1,4,4,144,9,At Risk High Value,High Priority
+C0006,2024-09-02,2019-06-05,40,65482805.4,1637070.135,121,Government,Construction,West,Net 60,3,1,3,3,133,7,At Risk High Value,High Priority
+C0009,2024-11-04,2019-04-14,34,68836324.8,2024597.788235294,58,Corporate,Rental,West,Net 60,4,2,2,4,224,8,At Risk High Spend,High Priority
+C0012,2024-10-10,2019-01-28,37,53404468.4,1443364.0108108108,83,Fleet Owner,Logistics,South,Advance,1,2,3,2,232,7,At Risk Loyal,Medium Priority
+C0013,2024-10-27,2019-01-02,44,76843692.4,1746447.5545454547,66,Dealer,Construction,West,Advance,2,2,4,4,244,10,At Risk High Value,High Priority
+C0020,2024-10-17,2019-01-26,37,42586254.6,1150979.854054054,76,Dealer,Logistics,East,Advance,3,2,3,1,231,6,At Risk Loyal,Medium Priority
+C0021,2024-10-01,2019-01-16,45,59956738.4,1332371.9644444445,92,Corporate,Mining,South,Net 15,5,1,4,3,143,8,At Risk High Value,High Priority
+C0022,2024-11-06,2019-01-13,38,56759064.0,1493659.5789473683,56,Retail,Infrastructure,South,Net 60,3,2,3,2,232,7,At Risk Loyal,Medium Priority
+C0024,2024-09-17,2019-01-22,44,60658309.2,1378597.9363636365,106,Dealer,Rental,South,Net 60,4,1,4,3,143,8,At Risk High Value,High Priority
+C0025,2024-08-18,2019-01-29,38,70349653.0,1851306.6578947369,136,Corporate,Infrastructure,West,Net 45,2,1,3,4,134,8,At Risk High Value,High Priority
+C0029,2024-06-30,2019-01-16,38,58176890.6,1530970.805263158,185,Dealer,Construction,South,Net 45,1,1,3,3,133,7,At Risk High Value,High Priority
+C0030,2024-09-02,2019-01-30,32,58263942.8,1820748.2125,121,Corporate,Construction,South,Net 60,5,1,1,3,113,5,At Risk High Spend,High Priority
+C0032,2024-10-25,2019-01-23,44,71991263.0,1636165.0681818181,68,Government,Logistics,West,Net 15,5,2,4,4,244,10,At Risk High Value,High Priority
+C0035,2024-11-12,2019-01-07,38,53340276.800000004,1403691.494736842,50,Dealer,Infrastructure,Central,Net 60,4,2,3,2,232,7,At Risk Loyal,Medium Priority
+C0041,2024-06-11,2019-01-11,38,68044561.6,1790646.3578947366,204,Government,Rental,South,Net 60,5,1,3,4,134,8,At Risk High Value,High Priority
+C0042,2024-10-13,2019-01-25,41,73882726.2,1802017.712195122,80,Fleet Owner,Rental,South,Net 15,4,2,4,4,244,10,At Risk High Value,High Priority
+C0047,2024-08-25,2019-04-06,30,57880918.0,1929363.9333333333,129,Corporate,Rental,West,Net 60,5,1,1,3,113,5,At Risk High Spend,High Priority
+C0056,2024-11-10,2019-01-08,36,60885469.8,1691263.0499999998,52,Dealer,Mining,North,Advance,4,2,2,3,223,7,At Risk High Spend,High Priority
+C0062,2024-10-31,2019-03-18,36,78963082.0,2193418.9444444445,62,Dealer,Construction,South,Net 60,1,2,2,4,224,8,At Risk High Spend,High Priority
+C0064,2024-10-18,2019-03-21,32,57893888.0,1809184.0,75,Corporate,Manufacturing,North,Net 45,3,2,2,3,223,7,At Risk High Spend,High Priority
+C0076,2024-10-06,2019-01-12,45,80026994.2,1778377.648888889,87,Government,Mining,South,Advance,2,1,4,4,144,9,At Risk High Value,High Priority
+C0080,2024-11-03,2019-02-20,42,56541324.2,1346222.004761905,59,Retail,Mining,South,Net 45,1,2,4,2,242,8,At Risk Loyal,Medium Priority
+C0083,2024-10-04,2019-05-23,45,89672688.2,1992726.4044444445,89,Dealer,Infrastructure,North,Net 45,2,1,4,4,144,9,At Risk High Value,High Priority
+C0084,2024-09-22,2019-04-29,39,73317161.4,1879927.2153846156,101,Corporate,Logistics,West,Net 60,3,1,3,4,134,8,At Risk High Value,High Priority
+C0085,2024-09-20,2019-01-01,37,60463527.2,1634149.3837837838,103,Retail,Mining,South,Net 45,4,1,3,3,133,7,At Risk High Value,High Priority
+C0088,2024-08-06,2019-01-26,36,57330201.8,1592505.6055555556,148,Corporate,Infrastructure,West,Net 45,1,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0089,2024-11-14,2019-01-02,37,47111014.0,1273270.6486486488,48,Corporate,Rental,West,Net 30,4,2,3,1,231,6,At Risk Loyal,Medium Priority
+C0090,2024-10-22,2019-03-16,43,51915256.6,1207331.5488372094,71,Government,Infrastructure,North,Net 15,1,2,4,2,242,8,At Risk Loyal,Medium Priority
+C0092,2024-07-30,2019-01-17,36,46760586.8,1298905.1888888888,155,Fleet Owner,Logistics,West,Advance,2,1,3,1,131,5,At Risk Loyal,Medium Priority
+C0100,2024-09-10,2019-01-25,38,48373950.0,1272998.6842105263,113,Government,Construction,North,Net 30,3,1,3,1,131,5,At Risk Loyal,Medium Priority
+C0101,2024-10-10,2019-02-26,38,62629058.6,1648133.1210526316,83,Corporate,Logistics,South,Net 60,5,2,3,3,233,8,At Risk High Value,High Priority
+C0102,2024-10-24,2019-03-11,34,71864051.2,2113648.564705882,69,Government,Infrastructure,East,Net 60,4,2,2,4,224,8,At Risk High Spend,High Priority
+C0103,2024-08-29,2019-02-21,40,75304293.2,1882607.33,125,Dealer,Infrastructure,South,Net 45,4,1,3,4,134,8,At Risk High Value,High Priority
+C0106,2024-11-12,2019-04-07,39,58339475.8,1495883.9948717947,50,Dealer,Infrastructure,Central,Advance,2,2,3,3,233,8,At Risk High Value,High Priority
+C0110,2024-06-21,2019-01-25,42,90807306.0,2162078.714285714,194,Dealer,Logistics,Central,Advance,5,1,4,4,144,9,At Risk High Value,High Priority
+C0116,2024-07-28,2019-01-08,35,64081942.6,1830912.6457142858,157,Dealer,Construction,North,Net 45,1,1,2,3,123,6,At Risk High Spend,High Priority
+C0119,2024-10-26,2019-01-07,51,67143205.2,1316533.4352941178,67,Government,Manufacturing,West,Net 60,4,2,4,4,244,10,At Risk High Value,High Priority
+C0123,2024-11-04,2019-01-16,36,70019319.0,1944981.0833333333,58,Corporate,Infrastructure,East,Net 30,3,2,3,4,234,9,At Risk High Value,High Priority
+C0124,2024-11-04,2019-01-11,42,54870405.8,1306438.2333333332,58,Dealer,Construction,West,Net 60,3,2,4,2,242,8,At Risk Loyal,Medium Priority
+C0126,2024-04-05,2019-03-05,33,64059034.8,1941182.8727272726,271,Dealer,Manufacturing,South,Net 15,4,1,2,3,123,6,At Risk High Spend,High Priority
+C0129,2024-10-31,2019-01-06,36,76393252.6,2122034.794444444,62,Corporate,Mining,North,Net 45,5,2,3,4,234,9,At Risk High Value,High Priority
+C0131,2024-06-14,2019-02-21,32,59008448.8,1844014.025,201,Corporate,Rental,South,Advance,2,1,2,3,123,6,At Risk High Spend,High Priority
+C0132,2024-10-01,2019-02-22,37,49004629.4,1324449.4432432433,92,Corporate,Construction,Central,Net 30,2,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0135,2024-08-27,2019-03-09,35,62791824.6,1794052.1314285714,127,Retail,Rental,South,Net 60,2,1,2,3,123,6,At Risk High Spend,High Priority
+C0136,2024-11-13,2019-03-23,37,45774176.2,1237139.8972972974,49,Dealer,Mining,West,Advance,3,2,3,1,231,6,At Risk Loyal,Medium Priority
+C0154,2024-08-21,2019-01-29,45,74171590.6,1648257.5688888887,133,Fleet Owner,Logistics,North,Net 15,5,1,4,4,144,9,At Risk High Value,High Priority
+C0156,2024-09-17,2019-01-14,33,67117436.4,2033861.7090909092,106,Government,Manufacturing,South,Net 15,5,1,2,4,124,7,At Risk High Spend,High Priority
+C0158,2024-09-26,2019-03-03,36,58875735.2,1635437.088888889,97,Corporate,Infrastructure,East,Advance,2,1,3,3,133,7,At Risk High Value,High Priority
+C0162,2024-10-14,2019-07-05,28,62233145.6,2222612.342857143,79,Retail,Mining,East,Net 15,4,2,1,3,213,6,At Risk High Spend,High Priority
+C0163,2024-08-05,2019-06-02,38,46377823.0,1220469.0263157894,149,Dealer,Logistics,West,Net 45,5,1,3,1,131,5,At Risk Loyal,Medium Priority
+C0164,2024-11-13,2019-01-11,36,45625652.8,1267379.2444444443,49,Government,Construction,North,Net 45,4,2,3,1,231,6,At Risk Loyal,Medium Priority
+C0169,2024-10-27,2019-03-25,40,69450095.6,1736252.39,66,Fleet Owner,Construction,West,Net 30,4,2,4,4,244,10,At Risk High Value,High Priority
+C0173,2024-10-18,2019-03-29,31,57999777.4,1870960.5612903226,75,Retail,Logistics,South,Net 30,1,2,1,3,213,6,At Risk High Spend,High Priority
+C0175,2024-11-01,2019-01-24,36,59434888.8,1650969.1333333333,61,Fleet Owner,Rental,East,Advance,5,2,3,3,233,8,At Risk High Value,High Priority
+C0176,2024-08-07,2019-01-14,42,66901722.800000004,1592898.161904762,147,Dealer,Logistics,South,Net 15,2,1,4,4,144,9,At Risk High Value,High Priority
+C0189,2024-11-11,2019-03-03,35,61121980.8,1746342.3085714285,51,Government,Manufacturing,South,Net 60,4,2,2,3,223,7,At Risk High Spend,High Priority
+C0192,2024-08-29,2019-01-19,40,69269688.4,1731742.2100000002,125,Fleet Owner,Logistics,East,Net 45,2,1,4,4,144,9,At Risk High Value,High Priority
+C0196,2024-10-28,2019-01-09,48,71291851.6,1485246.9083333332,65,Fleet Owner,Rental,North East,Net 60,3,2,4,4,244,10,At Risk High Value,High Priority
+C0197,2024-10-18,2019-02-22,47,77464617.6,1648183.3531914891,75,Government,Manufacturing,West,Net 45,2,2,4,4,244,10,At Risk High Value,High Priority
+C0198,2024-08-01,2019-03-27,36,63577917.2,1766053.2555555557,153,Government,Mining,West,Net 60,2,1,3,3,133,7,At Risk High Value,High Priority
+C0207,2024-10-13,2019-02-10,45,87068691.0,1934859.8,80,Corporate,Rental,East,Net 30,1,2,4,4,244,10,At Risk High Value,High Priority
+C0213,2024-08-31,2019-02-26,30,66248437.6,2208281.2533333334,123,Fleet Owner,Rental,West,Net 15,4,1,1,3,113,5,At Risk High Spend,High Priority
+C0218,2024-10-16,2019-02-02,36,44324901.0,1231247.25,77,Fleet Owner,Construction,West,Advance,5,2,3,1,231,6,At Risk Loyal,Medium Priority
+C0220,2024-11-06,2019-01-19,43,53467975.0,1243441.2790697673,56,Government,Infrastructure,Central,Net 60,2,2,4,2,242,8,At Risk Loyal,Medium Priority
+C0221,2024-09-05,2019-01-17,44,82001959.0,1863680.8863636365,118,Dealer,Logistics,North,Net 45,5,1,4,4,144,9,At Risk High Value,High Priority
+C0224,2024-10-31,2019-01-30,36,54050072.4,1501390.9,62,Retail,Manufacturing,East,Net 60,3,2,3,2,232,7,At Risk Loyal,Medium Priority
+C0225,2024-07-17,2019-03-17,48,69254158.0,1442794.9583333333,168,Fleet Owner,Logistics,North,Advance,5,1,4,4,144,9,At Risk High Value,High Priority
+C0227,2024-10-24,2019-02-13,34,57926647.6,1703724.9294117647,69,Fleet Owner,Infrastructure,East,Advance,1,2,2,3,223,7,At Risk High Spend,High Priority
+C0228,2024-09-10,2019-03-27,34,61132479.4,1798014.0999999999,113,Government,Construction,South,Net 30,3,1,2,3,123,6,At Risk High Spend,High Priority
+C0230,2024-10-31,2019-02-19,38,62086661.8,1633859.5210526315,62,Dealer,Infrastructure,North,Net 15,5,2,3,3,233,8,At Risk High Value,High Priority
+C0235,2024-09-10,2019-05-08,38,60478356.4,1591535.694736842,113,Fleet Owner,Mining,East,Net 30,5,1,3,3,133,7,At Risk High Value,High Priority
+C0236,2024-10-25,2019-03-21,41,57861179.0,1411248.268292683,68,Corporate,Mining,West,Net 15,1,2,4,3,243,9,At Risk High Value,High Priority
+C0237,2024-10-15,2019-01-28,44,74820743.4,1700471.4409090912,78,Dealer,Infrastructure,South,Advance,5,2,4,4,244,10,At Risk High Value,High Priority
+C0240,2024-11-10,2019-02-19,46,92835709.4,2018167.595652174,52,Corporate,Manufacturing,South,Net 30,1,2,4,4,244,10,At Risk High Value,High Priority
+C0241,2024-10-31,2019-02-01,39,73396972.0,1881973.641025641,62,Government,Construction,West,Net 60,1,2,3,4,234,9,At Risk High Value,High Priority
+C0246,2024-11-02,2019-01-26,35,77080113.6,2202288.96,60,Retail,Manufacturing,North,Net 30,2,2,2,4,224,8,At Risk High Spend,High Priority
+C0247,2024-11-13,2019-02-14,39,67759559.60000001,1737424.6051282054,49,Corporate,Logistics,East,Net 45,2,2,3,4,234,9,At Risk High Value,High Priority
+C0249,2024-09-03,2019-01-16,35,63391180.8,1811176.5942857142,120,Corporate,Construction,West,Net 45,4,1,2,3,123,6,At Risk High Spend,High Priority
+C0251,2024-07-06,2019-01-09,36,60544705.8,1681797.3833333333,179,Dealer,Mining,North,Advance,4,1,3,3,133,7,At Risk High Value,High Priority
+C0254,2024-09-25,2019-07-01,48,89556446.6,1865759.3041666665,98,Dealer,Mining,West,Advance,5,1,4,4,144,9,At Risk High Value,High Priority
+C0255,2024-11-11,2019-01-05,45,71144094.2,1580979.8711111112,51,Retail,Infrastructure,South,Net 15,4,2,4,4,244,10,At Risk High Value,High Priority
+C0256,2024-09-19,2019-01-03,30,58794725.4,1959824.18,104,Corporate,Infrastructure,North East,Net 45,4,1,1,3,113,5,At Risk High Spend,High Priority
+C0258,2024-10-10,2019-02-04,28,62250978.4,2223249.2285714285,83,Corporate,Mining,South,Net 60,2,2,1,3,213,6,At Risk High Spend,High Priority
+C0263,2024-11-01,2019-03-06,35,61677496.4,1762214.1828571428,61,Government,Rental,South,Net 60,3,2,2,3,223,7,At Risk High Spend,High Priority
+C0264,2024-11-02,2019-01-02,36,67321592.8,1870044.2444444443,60,Retail,Infrastructure,West,Net 60,4,2,3,4,234,9,At Risk High Value,High Priority
+C0268,2024-10-07,2019-01-21,32,63709103.6,1990909.4875,86,Government,Mining,West,Net 60,3,1,2,3,123,6,At Risk High Spend,High Priority
+C0274,2024-06-27,2019-01-08,39,54639688.2,1401017.6461538463,188,Dealer,Mining,North,Net 60,3,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0275,2024-11-06,2019-06-17,45,64270295.0,1428228.7777777778,56,Fleet Owner,Construction,West,Net 15,5,2,4,3,243,9,At Risk High Value,High Priority
+C0277,2024-09-14,2019-05-28,36,43668914.6,1213025.4055555556,109,Dealer,Logistics,West,Net 60,1,1,3,1,131,5,At Risk Loyal,Medium Priority
+C0280,2024-11-05,2019-01-12,42,59078520.8,1406631.4476190475,57,Corporate,Construction,West,Advance,4,2,4,3,243,9,At Risk High Value,High Priority
+C0288,2024-10-18,2019-02-21,55,97218403.8,1767607.3418181818,75,Dealer,Infrastructure,North,Net 30,3,2,4,4,244,10,At Risk High Value,High Priority
+C0293,2024-09-25,2019-01-19,36,66815451.4,1855984.7611111111,98,Dealer,Logistics,West,Net 30,3,1,3,3,133,7,At Risk High Value,High Priority
+C0295,2024-10-09,2019-03-07,38,65390145.6,1720793.305263158,84,Corporate,Mining,East,Net 45,5,2,3,3,233,8,At Risk High Value,High Priority
+C0296,2024-11-07,2019-01-02,40,56944680.8,1423617.02,55,Corporate,Manufacturing,East,Net 60,2,2,4,2,242,8,At Risk Loyal,Medium Priority
+C0297,2024-07-01,2019-02-13,34,73065015.6,2148971.0470588235,184,Fleet Owner,Rental,South,Net 15,3,1,2,4,124,7,At Risk High Spend,High Priority
+C0310,2024-11-07,2019-05-30,39,59059490.6,1514345.912820513,55,Government,Infrastructure,East,Net 30,4,2,3,3,233,8,At Risk High Value,High Priority
+C0311,2024-09-17,2019-02-03,41,69331648.2,1691015.8097560976,106,Government,Infrastructure,North,Net 45,4,1,4,4,144,9,At Risk High Value,High Priority
+C0314,2024-09-26,2019-01-22,36,58625243.800000004,1628478.9944444445,97,Retail,Logistics,East,Net 15,1,1,3,3,133,7,At Risk High Value,High Priority
+C0318,2024-10-17,2019-01-08,36,62202116.0,1727836.5555555555,76,Corporate,Logistics,North,Net 45,3,2,3,3,233,8,At Risk High Value,High Priority
+C0321,2024-06-28,2019-01-04,38,54558976.4,1435762.5368421052,187,Retail,Logistics,South,Net 60,2,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0330,2024-08-10,2019-02-12,38,54285450.6,1428564.4894736842,144,Retail,Infrastructure,East,Net 30,3,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0335,2024-11-03,2019-01-31,38,60351028.0,1588184.9473684211,59,Government,Infrastructure,North East,Net 15,5,2,3,3,233,8,At Risk High Value,High Priority
+C0337,2024-08-25,2019-04-15,34,73457151.8,2160504.464705882,129,Corporate,Manufacturing,North,Advance,2,1,2,4,124,7,At Risk High Spend,High Priority
+C0341,2024-10-07,2019-03-10,36,66838579.4,1856627.2055555554,86,Fleet Owner,Mining,North,Net 45,5,1,3,4,134,8,At Risk High Value,High Priority
+C0342,2024-10-09,2019-12-04,36,72821567.8,2022821.3277777778,84,Dealer,Infrastructure,North,Net 45,5,2,3,4,234,9,At Risk High Value,High Priority
+C0358,2024-10-01,2019-04-17,36,59405501.6,1650152.8222222223,92,Government,Infrastructure,West,Net 15,4,1,3,3,133,7,At Risk High Value,High Priority
+C0362,2024-10-11,2019-02-26,37,53495189.2,1445815.9243243244,82,Corporate,Rental,West,Net 15,1,2,3,2,232,7,At Risk Loyal,Medium Priority
+C0365,2024-09-15,2019-01-04,39,60336743.2,1547095.9794871795,108,Government,Manufacturing,East,Net 60,1,1,3,3,133,7,At Risk High Value,High Priority
+C0371,2024-11-02,2019-01-03,47,82052808.0,1745804.425531915,60,Retail,Rental,South,Net 15,3,2,4,4,244,10,At Risk High Value,High Priority
+C0372,2024-07-10,2019-02-15,36,52822436.0,1467289.888888889,175,Government,Logistics,South,Net 60,4,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0373,2024-09-02,2019-04-03,38,69753317.8,1835613.6263157893,121,Corporate,Manufacturing,South,Net 15,3,1,3,4,134,8,At Risk High Value,High Priority
+C0375,2024-11-03,2019-02-20,42,81286325.6,1935388.7047619047,59,Fleet Owner,Mining,West,Net 60,1,2,4,4,244,10,At Risk High Value,High Priority
+C0380,2024-11-03,2019-01-29,50,77887431.8,1557748.636,59,Fleet Owner,Manufacturing,South,Net 45,5,2,4,4,244,10,At Risk High Value,High Priority
+C0384,2024-09-09,2019-02-05,39,72157498.2,1850192.2615384615,114,Retail,Construction,South,Net 45,3,1,3,4,134,8,At Risk High Value,High Priority
+C0385,2024-09-23,2019-07-27,37,67435700.6,1822586.5027027025,100,Corporate,Manufacturing,West,Net 45,2,1,3,4,134,8,At Risk High Value,High Priority
+C0390,2024-11-09,2019-03-23,32,64132451.0,2004139.09375,53,Fleet Owner,Construction,North,Advance,3,2,2,3,223,7,At Risk High Spend,High Priority
+C0401,2024-10-25,2019-01-11,36,58231157.8,1617532.161111111,68,Government,Logistics,North East,Net 60,1,2,3,3,233,8,At Risk High Value,High Priority
+C0406,2024-10-11,2019-02-25,32,64818334.4,2025572.95,82,Dealer,Logistics,West,Advance,3,2,2,3,223,7,At Risk High Spend,High Priority
+C0408,2024-11-02,2019-07-06,36,60127186.2,1670199.6166666667,60,Government,Infrastructure,South,Net 60,4,2,3,3,233,8,At Risk High Value,High Priority
+C0409,2024-10-09,2019-01-19,45,60821412.6,1351586.9466666668,84,Government,Logistics,West,Net 45,1,2,4,3,243,9,At Risk High Value,High Priority
+C0413,2024-11-08,2019-02-06,41,62380011.4,1521463.6926829268,54,Fleet Owner,Manufacturing,South,Net 15,1,2,4,3,243,9,At Risk High Value,High Priority
+C0415,2024-10-11,2019-03-21,33,68592455.6,2078559.2606060605,82,Government,Infrastructure,North East,Net 30,1,2,2,4,224,8,At Risk High Spend,High Priority
+C0416,2024-10-20,2019-01-05,37,46006682.0,1243423.8378378379,73,Dealer,Manufacturing,South,Net 30,2,2,3,1,231,6,At Risk Loyal,Medium Priority
+C0419,2024-09-30,2019-03-05,31,61514207.2,1984329.2645161292,93,Fleet Owner,Logistics,West,Net 45,1,1,1,3,113,5,At Risk High Spend,High Priority
+C0421,2024-06-21,2019-04-06,38,69466242.8,1828059.0210526315,194,Retail,Construction,South,Net 30,3,1,3,4,134,8,At Risk High Value,High Priority
+C0422,2024-11-04,2019-09-19,37,65678984.2,1775107.6810810813,58,Government,Construction,South,Net 60,5,2,3,3,233,8,At Risk High Value,High Priority
+C0424,2024-09-23,2019-03-22,35,58183379.4,1662382.2685714285,100,Retail,Construction,West,Net 45,4,1,2,3,123,6,At Risk High Spend,High Priority
+C0428,2024-08-26,2019-01-25,43,66337820.6,1542740.0139534883,128,Retail,Construction,North,Net 60,4,1,4,3,143,8,At Risk High Value,High Priority
+C0429,2024-10-21,2019-02-08,42,69444114.2,1653431.2904761906,72,Fleet Owner,Logistics,West,Net 45,3,2,4,4,244,10,At Risk High Value,High Priority
+C0432,2024-10-04,2019-01-26,37,49310040.800000004,1332703.8054054056,89,Fleet Owner,Mining,South,Net 30,3,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0435,2024-11-01,2019-10-11,50,73908258.2,1478165.164,61,Dealer,Manufacturing,South,Net 45,4,2,4,4,244,10,At Risk High Value,High Priority
+C0438,2024-09-01,2019-06-17,39,61720027.0,1582564.7948717948,122,Corporate,Rental,East,Net 30,2,1,3,3,133,7,At Risk High Value,High Priority
+C0440,2024-10-21,2019-01-29,44,82426773.6,1873335.7636363634,72,Retail,Manufacturing,South,Net 30,5,2,4,4,244,10,At Risk High Value,High Priority
+C0450,2024-09-12,2019-01-15,38,55345960.4,1456472.6421052632,111,Fleet Owner,Construction,East,Advance,5,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0451,2024-07-06,2019-01-07,37,49725150.4,1343922.9837837839,179,Government,Manufacturing,East,Advance,3,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0461,2024-10-31,2019-02-27,36,56714684.2,1575407.8944444444,62,Corporate,Infrastructure,North,Net 45,5,2,3,2,232,7,At Risk Loyal,Medium Priority
+C0462,2024-11-13,2019-01-06,49,82777824.6,1689343.3591836733,49,Retail,Logistics,South,Net 15,5,2,4,4,244,10,At Risk High Value,High Priority
+C0464,2024-09-13,2019-01-18,38,67405736.8,1773835.1789473684,110,Corporate,Infrastructure,North,Net 45,1,1,3,4,134,8,At Risk High Value,High Priority
+C0467,2024-11-06,2019-01-02,48,62880162.4,1310003.3833333333,56,Retail,Construction,North,Net 15,5,2,4,3,243,9,At Risk High Value,High Priority
+C0468,2024-11-10,2019-05-10,49,75254807.6,1535812.4,52,Fleet Owner,Rental,South,Net 60,1,2,4,4,244,10,At Risk High Value,High Priority
+C0470,2024-09-27,2019-01-25,36,49194933.2,1366525.9222222222,96,Government,Mining,South,Net 45,1,1,3,2,132,6,At Risk Loyal,Medium Priority
+C0476,2024-09-29,2019-01-13,34,73746173.2,2169005.094117647,94,Fleet Owner,Infrastructure,North,Net 60,3,1,2,4,124,7,At Risk High Spend,High Priority
+C0477,2024-10-13,2019-06-12,36,57746038.6,1604056.6277777778,80,Government,Construction,West,Net 15,5,2,3,2,232,7,At Risk Loyal,Medium Priority
+C0485,2024-10-01,2019-01-14,28,59146123.8,2112361.564285714,92,Fleet Owner,Rental,West,Net 60,1,1,1,3,113,5,At Risk High Spend,High Priority
+C0489,2024-08-17,2019-04-14,47,70625273.0,1502665.3829787234,137,Fleet Owner,Rental,South,Net 30,5,1,4,4,144,9,At Risk High Value,High Priority
+C0491,2024-07-04,2019-03-27,27,65215944.4,2415405.348148148,181,Dealer,Infrastructure,South,Net 60,1,1,1,3,113,5,At Risk High Spend,High Priority
+C0492,2024-11-05,2019-02-04,35,61798115.2,1765660.4342857143,57,Dealer,Rental,East,Net 60,1,2,2,3,223,7,At Risk High Spend,High Priority
+C0498,2024-08-19,2019-03-01,28,64864362.8,2316584.3857142855,135,Fleet Owner,Construction,East,Net 30,3,1,1,3,113,5,At Risk High Spend,High Priority
