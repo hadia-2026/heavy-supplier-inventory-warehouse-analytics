@@ -1,0 +1,6 @@
+supplier_id,supplier_name,risk_signal_count,relative_risk_tier,risk_reasons,received_on_time_rate,received_late_rate,cancel_rate,avg_delivery_delay_days,procurement_contribution_percent,high_criticality_share_percent
+SUP0003,Shanghai Distributor Supplies,3,Higher Relative Risk,"Lower On-Time Performance, Higher Cancellation Rate, Higher Average Delay",80.02203452074917,14.983474109438118,10.220903395977581,0.5313991920675726,12.597122795038826,94.46491973673633
+SUP0008,Hangzhou OEM Supplies,2,Moderate Relative Risk,"Higher Late Rate, Higher Average Delay",80.12490815576781,15.797207935341662,9.56810631229236,0.5455547391623806,12.532627243819059,94.40947965665583
+SUP0001,Shenzhen OEM Supplies,1,Watch,Lower On-Time Performance,80.02261590652093,15.077271013946476,9.884510869565217,0.4964191481341877,12.597847417813968,94.36137489101884
+SUP0007,Suzhou Local Vendor Supplies,1,Watch,Higher Late Rate,80.45471213788046,15.328199486615329,9.940554821664465,0.528052805280528,12.587603094906063,94.15862804313639
+SUP0002,Guangzhou Local Vendor Supplies,1,Watch,Higher Cancellation Rate,80.72106261859582,15.028462998102468,10.28260129383725,0.5161290322580645,12.06194356969,94.06304224612548
