@@ -1,0 +1,10 @@
+validation_check,issues,status
+Duplicate product-month forecasts,0,Passed
+Duplicate warehouse-month forecasts,0,Passed
+Missing product demand forecasts,0,Passed
+Negative product demand forecasts,0,Passed
+Duplicate replenishment combinations,0,Passed
+Missing reorder points,0,Passed
+Duplicate scenario observations,0,Passed
+Missing scenario risk classifications,0,Passed
+Remaining adjusted shortage cases,0,Passed

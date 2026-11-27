@@ -1,0 +1,12 @@
+dataset,actual_rows,expected_rows,status
+Historical Monthly Demand,2160,2160,Passed
+Model Development Dataset,1800,1800,Passed
+Test Predictions,360,360,Passed
+Product Forecast Performance,30,30,Passed
+Future Demand Forecast,90,90,Passed
+Warehouse Demand Forecast,540,540,Passed
+Historical Stock Risk Audit,180,180,Passed
+Replenishment Plan,180,180,Passed
+Stockout Scenario Analysis,720,720,Passed
+Vulnerable Combinations,42,42,Passed
+Stress Adjusted Plan,180,180,Passed

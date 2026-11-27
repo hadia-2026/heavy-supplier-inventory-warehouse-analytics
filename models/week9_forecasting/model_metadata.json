@@ -1,0 +1,56 @@
+{
+    "project": "Heavy Supplier Inventory and Warehouse Analytics",
+    "project_stage": "Week 9 - Predictive Analytics",
+    "model_name": "Gradient Boosting Regressor",
+    "model_file": "gradient_boosting_forecast.joblib",
+    "target_variable": "demand_units",
+    "feature_columns": [
+        "year",
+        "month_number",
+        "quarter",
+        "time_index",
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_6",
+        "lag_12",
+        "rolling_mean_3",
+        "rolling_mean_6",
+        "rolling_mean_12",
+        "rolling_std_3",
+        "rolling_std_6",
+        "product_id"
+    ],
+    "training_observations": 1800,
+    "historical_observations": 2160,
+    "number_of_products": 30,
+    "historical_start_date": "2019-01-01",
+    "historical_cutoff_date": "2024-12-31",
+    "deployment_training_start": "2020-01-01",
+    "deployment_training_end": "2024-12-31",
+    "forecast_frequency": "Monthly",
+    "forecast_horizon_months": 3,
+    "forecast_method": "Recursive multi-step forecasting",
+    "test_evaluation_method": "Rolling one-month-ahead",
+    "test_metrics": {
+        "MAE": 74.9513,
+        "RMSE": 93.1439,
+        "WAPE_percent": 13.5008
+    },
+    "benchmark_model": "12-Month Moving Average",
+    "benchmark_test_WAPE_percent": 13.5306,
+    "historical_context_file": "forecast_history.csv",
+    "software_versions": {
+        "python": "3.14.4",
+        "pandas": "3.0.6",
+        "numpy": "2.5.3",
+        "scikit_learn": "1.9.1",
+        "joblib": "1.6.0"
+    },
+    "limitations": [
+        "Forecasts are based on historical fulfilled demand.",
+        "Recursive multi-month accuracy has not been independently validated.",
+        "Machine learning provides marginal improvement over the statistical baseline.",
+        "Warehouse forecasts are allocated estimates."
+    ]
+}

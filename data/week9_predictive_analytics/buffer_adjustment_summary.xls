@@ -1,0 +1,4 @@
+replenishment_priority,combinations,total_additional_buffer,avg_additional_buffer,max_additional_buffer
+Buffer Adjustment Review,22,106,4.818181818181818,13
+High Priority Review,20,128,6.4,16
+Maintain Proposed Threshold,138,0,0.0,0

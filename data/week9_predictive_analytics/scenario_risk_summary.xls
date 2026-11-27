@@ -1,0 +1,5 @@
+scenario,Protected,Safety Stock Erosion,Stock Depletion,Potential Shortage
+Normal Conditions,180,0,0,0
+Demand Surge,0,180,0,0
+Supplier Delay,0,179,0,1
+Combined Stress,0,138,0,42
