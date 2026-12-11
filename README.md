@@ -52,11 +52,11 @@ The project follows a structured 12-week Data Science roadmap.
 
 - ✅ Week 7 — Supplier Reliability & Risk
 - ✅ Week 8 — Customer Analytics & RFM Segmentation
-- ✅ Week 9 — Predictive Analytics: Demand Forecasting, Stockout & Reorder Prediction
+-     Week 9 — Predictive Analytics: Demand Forecasting, Stockout & Reorder Prediction
 
 ### Phase 4 — BI, Strategy & Final Delivery
 
-- ⏳ Week 10 — BI Dashboard & KPI Framework
+-     Week 10 — BI Dashboard & KPI Framework - Built — Validation Pending
 - ⏳ Week 11 — Anomaly Detection & Strategic Recommendations
 - ⏳ Week 12 — Final Presentation, Documentation & Project Delivery
 
@@ -528,28 +528,98 @@ Detailed weekly activities, methodologies, findings, challenges, and deliverable
 - [Week 8 — Customer Analytics & RFM Segmentation](docs/sprint_logs/week_08.md)
 - [Week 9 — Predictive Analytics](docs/sprint_logs/week_09.md)
 
-## Next Stage — Week 10
+## Week 10 — Power BI Dashboard Development
 
-The next project stage focuses on Business Intelligence Dashboard and KPI Framework development using Power BI.
+Week 10 focused on integrating the analytical outputs generated throughout Weeks 1–9 into a unified, interactive business intelligence solution using Microsoft Power BI.
 
-Planned activities include:
+### Key Accomplishments
 
-- Integrating analytical outputs from previous weeks.
-- Designing a structured analytical data model.
-- Establishing appropriate table relationships.
-- Developing business KPIs and DAX measures.
-- Creating interactive analytical visualizations.
-- Integrating demand forecasts and replenishment planning.
-- Developing an executive-level operational dashboard.
+- Integrated historical datasets and previously generated analytical outputs.
+- Developed a Power Query data preparation framework consisting of 24 queries.
+- Established a star-schema analytical model with 9 fact tables, 6 dimension tables, and 26 active relationships.
+- Created dedicated date and scenario dimensions.
+- Developed 65 DAX measures organized into 10 analytical categories.
+- Built seven interactive dashboard pages.
+- Implemented consistent dashboard design, page navigation, KPI cards, analytical charts, matrices, slicers, contextual tooltips, and reset functionality.
+- Integrated demand forecasting, model evaluation, stockout scenario analysis, and stress-adjusted replenishment recommendations.
+- Functionally tested slicers and reset buttons across all seven dashboard pages.
 
----
+### Power BI Dashboard Pages
+
+| Dashboard Page | Analytical Focus |
+|---|---|
+| Executive Overview | Business performance, revenue and profitability |
+| Product Performance | ABC classification, product movement and profitability |
+| Inventory Health | Stock movements, inventory activity and potential stagnation |
+| Warehouse Efficiency | Throughput, warehouse benchmarking and bottlenecks |
+| Supplier Performance | Supplier reliability, delivery performance and procurement dependency |
+| Customer Analytics | RFM segmentation, customer value and retention priorities |
+| Predictive Analytics | Demand forecasting, stockout scenarios and replenishment planning |
+
+### Key Analytical Benchmarks
+
+The dashboard incorporates the following reference results from the previous Python analytical phases.
+
+| Indicator | Reference Result |
+|---|---:|
+| Delivered Sales Revenue, Excluding GST | 22.96 billion |
+| Delivered Orders | 18,033 |
+| Products | 30 |
+| Warehouses | 6 |
+| Suppliers | 8 |
+| Customers | 500 |
+| Potential Stagnation Combinations | 15 |
+| Warehouse Bottleneck Signals | 10 |
+| Supplier On-Time Delivery Rate | 80.41% |
+| At-Risk Customers | 150 |
+| At-Risk Customer Value Share | 32.97% |
+| Q1 2025 Forecast Demand | 48,511.24 units |
+| Gradient Boosting Test WAPE | 13.50% |
+| Moving Average Test WAPE | 13.53% |
+| Average Recommended Reorder Point | 97.91 units |
+| Combined Stress Vulnerable Combinations | 42 |
+| Additional Recommended Buffer | 234 units |
+
+### Deliverables
+
+- [Power BI Dashboard](dashboards/Heavy_Supplier_Inventory_Warehouse_Analytics.pbix)
+- [Week 10 Sprint Documentation](docs/sprint_logs/week_10.md)
+
+### Validation Status
+
+Dashboard construction and basic slicer functionality have been completed. Comprehensive DAX measure validation, visual aggregation verification, numerical reconciliation, tooltip verification, and advanced drill-through refinement remain pending.
+
+The Q1 2025 demand forecasts represent a historical forecasting exercise. Inventory recommendations and stockout scenarios are conditional analytical outputs rather than guaranteed operational outcomes.
+
+
 
 ## Project Status
 
-**In Progress — Week 9 analytical work completed**
+## Current Project Status
 
-**Overall Progress: 75%**
+**Current Phase:** Phase 4 — Business Intelligence, Strategy & Final Delivery
 
-**Upcoming: Week 10 — BI Dashboard & KPI Framework**
+**Latest Sprint:** Week 10 — Power BI Dashboard Development
 
-This repository is continuously updated as part of the CadetX Data Science internship project.
+**Next Sprint:** Week 11 — Anomaly Detection, Risk Analytics & Strategic Recommendations
+
+### Progress Summary
+
+- Weeks 1–9 analytical development completed.
+- Power BI analytical data model implemented.
+- 65 DAX measures developed.
+- Seven interactive dashboard pages constructed.
+- Historical analytics and predictive modeling outputs integrated.
+- Slicers and reset functionality tested.
+- Comprehensive dashboard validation pending.
+
+### Upcoming Tasks
+
+- Comprehensive DAX measure validation.
+- Visual field and aggregation verification.
+- Reconciliation of Power BI results with Python outputs.
+- Anomaly detection and operational risk analysis.
+- Risk & Anomaly Analytics dashboard development.
+- Strategic business recommendations.
+- Final project report and presentation.
+- Final repository organization and project delivery.
