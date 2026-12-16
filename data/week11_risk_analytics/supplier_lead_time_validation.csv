@@ -1,0 +1,5 @@
+validation_check,status
+Received order count,PASS
+Average actual lead time,PASS
+Average delivery delay,PASS
+Lead-time gap,PASS

@@ -1,0 +1,8 @@
+indicator,evaluated_combinations,flagged_combinations,flagged_rate_percent
+negative_stock_flag,180,0,0.0
+invalid_threshold_flag,180,0,0.0
+threshold_hierarchy_flag,180,0,0.0
+below_safety_stock_flag,180,0,0.0
+below_reorder_level_flag,180,0,0.0
+above_max_stock_flag,180,180,100.0
+extreme_threshold_exceedance_flag,180,180,100.0

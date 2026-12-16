@@ -1,0 +1,6 @@
+risk_category,total_indicators,indicators_requiring_review,indicators_without_flags
+Data Quality,2,1,1
+Operational Review,9,9,0
+Predictive Model Uncertainty,3,3,0
+Scenario Vulnerability,3,2,1
+Statistical Anomaly,7,6,1

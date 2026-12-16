@@ -1,0 +1,26 @@
+validation_check,status
+Customer count,PASS
+Customer identifier uniqueness,PASS
+Historical RFM reconciliation,PASS
+Historical customer revenue scope,PASS
+Delivered customer revenue,PASS
+Delivered customer orders,PASS
+Historical monetary value,PASS
+IQR anomaly candidates,PASS
+Multiple IQR behavioral signals,PASS
+Isolation Forest candidates,PASS
+Both detection methods,PASS
+IQR only candidates,PASS
+Isolation Forest only candidates,PASS
+Unique combined anomaly candidates,PASS
+Retention customer count,PASS
+Retention and anomaly overlap,PASS
+High priority retention cases,PASS
+Behavioral review outside retention,PASS
+Unique customers requiring review,PASS
+Customer priority distribution,PASS
+Historical retention monetary value,PASS
+Historical review candidate value,PASS
+Customer monetary share reconciliation,PASS
+Segment customer count reconciliation,PASS
+Customer recommendation completeness,PASS

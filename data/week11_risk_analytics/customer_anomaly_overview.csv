@@ -1,0 +1,9 @@
+indicator,risk_category,analysis_level,evaluated_records,flagged_records,flagged_rate_percent
+Customer Behavioral IQR,Statistical Anomaly,Customer,500,33,6.6000000000000005
+Customer Isolation Forest,Statistical Anomaly,Customer,500,25,5.0
+Both Detection Methods,Statistical Anomaly,Customer,500,19,3.8
+Combined Customer Anomalies,Statistical Anomaly,Customer,500,39,7.8
+RFM Retention Review,Operational Review,Customer,500,150,30.0
+Retention and Anomaly Overlap,Operational Review,Customer,500,15,3.0
+High Priority Retention Review,Operational Review,Customer,500,9,1.7999999999999998
+Unique Customers Requiring Review,Operational Review,Customer,500,174,34.8

@@ -1,0 +1,10 @@
+validation_check,status
+Total purchase orders,PASS
+Received purchase orders,PASS
+Cancelled purchase orders,PASS
+On-time delivery counts,PASS
+Late delivery counts,PASS
+Early delivery counts,PASS
+Received on-time rates,PASS
+Received late delivery rates,PASS
+Supplier cancellation rates,PASS

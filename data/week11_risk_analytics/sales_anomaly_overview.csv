@@ -1,0 +1,7 @@
+detection_method,analysis_level,evaluated_records,flagged_records,anomaly_rate_percent,methodological_note
+Business Rule Validation,Transaction Line,117656,0,0.0,Transaction consistency checks
+Quantity IQR,Transaction Line,117656,0,0.0,Product-specific statistical screening
+Revenue IQR,Transaction Line,117656,0,0.0,Dependent on quantity and fixed selling prices
+Profitability Assessment,Transaction Line,117656,0,0.0,Based on estimated product master costs
+Rolling Z-Score,Product-Month,1800,27,1.5,Previous 12-month mean and standard deviation
+Isolation Forest,Sales Order,18033,181,1.003715410636056,Exploratory screening with 1% contamination

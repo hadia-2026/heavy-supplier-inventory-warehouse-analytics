@@ -1,0 +1,6 @@
+validation,evaluated_records,flagged_records,flagged_rate_percent
+Negative Running Balance,237230,0,0.0
+Zero Running Balance,237230,0,0.0
+Invalid Movement Quantity,237230,0,0.0
+Inventory-Ledger Balance Mismatch,180,0,0.0
+Balance Transition Inconsistency,75055,0,0.0

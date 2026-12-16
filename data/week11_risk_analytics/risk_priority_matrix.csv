@@ -1,0 +1,7 @@
+business_area,Critical,High,Medium,Monitoring
+Sales,0,0,2,0
+Inventory,1,1,2,0
+Warehouse,0,1,0,0
+Supplier,0,1,3,2
+Customer,0,1,3,0
+Predictive,0,2,4,1

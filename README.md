@@ -591,35 +591,81 @@ Dashboard construction and basic slicer functionality have been completed. Compr
 
 The Q1 2025 demand forecasts represent a historical forecasting exercise. Inventory recommendations and stockout scenarios are conditional analytical outputs rather than guaranteed operational outcomes.
 
+## Week 11 — Anomaly Detection and Risk Analytics
+
+### Objectives
+
+- Detect unusual sales, demand, inventory, procurement, and customer patterns.
+- Assess forecasting and stockout risks.
+- Consolidate business risk indicators and strategic recommendations.
+- Extend the Power BI dashboard with risk monitoring capabilities.
+
+### Key Findings
+
+| Risk Indicator | Result |
+|---|---:|
+| Unusual sales order candidates | 181 |
+| Monthly product demand anomalies | 27 |
+| Inventory combinations exceeding maximum stock | 180 |
+| Temporal stock movement anomalies | 9 |
+| Potential inventory stagnation cases | 15 |
+| Warehouses requiring efficiency review | 1 |
+| Unusual procurement value candidates | 503 |
+| Monthly procurement anomalies | 4 |
+| Customer behavioral anomaly candidates | 39 |
+| Customers requiring review | 174 |
+| Products requiring forecast review | 16 |
+| Potential shortage combinations under combined stress | 42 |
+| Recommended additional buffer units | 234 |
+
+### Deliverables
+
+- Statistical anomaly detection using IQR and rolling Z-scores.
+- Machine learning anomaly detection using Isolation Forest.
+- Consolidated risk register containing 24 risk indicators.
+- 16 strategic recommendations and associated monitoring KPIs.
+- Proposed 90-day business improvement roadmap.
+- 123 analytical CSV outputs.
+- 72 Power BI reference benchmarks covering 62 measures.
+- Risk & Anomaly Analytics dashboard page.
+
+### Project Files
+
+- [Week 11 Notebook](notebooks/11_anomaly_detection_risk_analytics.ipynb)
+- [Week 11 Analytical Outputs](data/week11_risk_analytics/)
+- [Week 11 Sprint Report](docs/sprint_logs/week_11.md)
+
+### Limitations
+
+Statistical and machine learning anomaly candidates represent
+observations requiring investigation rather than confirmed
+business errors or fraudulent activities.
+
+Stockout scenarios represent hypothetical planning conditions,
+and the proposed recommendations have not been implemented
+or evaluated in a live business environment.
 
 
 ## Project Status
 
-## Current Project Status
+### Current Project Status
 
-**Current Phase:** Phase 4 — Business Intelligence, Strategy & Final Delivery
+- Weeks 1–9: Completed
+- Week 10: Power BI Dashboard Development — Completed
+- Week 11: Anomaly Detection and Risk Analytics — Completed
+- Week 12: Final Validation, Documentation and Project Delivery — Upcoming
 
-**Latest Sprint:** Week 10 — Power BI Dashboard Development
+### Development Progress
 
-**Next Sprint:** Week 11 — Anomaly Detection, Risk Analytics & Strategic Recommendations
+- Planned weekly development: 11 of 12 weeks (91.67%)
+- Power BI dashboard pages: 8
+- DAX measures: 77
+- Comprehensive dashboard and DAX validation: Pending Week 12
 
-### Progress Summary
+### Next Steps
 
-- Weeks 1–9 analytical development completed.
-- Power BI analytical data model implemented.
-- 65 DAX measures developed.
-- Seven interactive dashboard pages constructed.
-- Historical analytics and predictive modeling outputs integrated.
-- Slicers and reset functionality tested.
-- Comprehensive dashboard validation pending.
-
-### Upcoming Tasks
-
-- Comprehensive DAX measure validation.
-- Visual field and aggregation verification.
-- Reconciliation of Power BI results with Python outputs.
-- Anomaly detection and operational risk analysis.
-- Risk & Anomaly Analytics dashboard development.
-- Strategic business recommendations.
-- Final project report and presentation.
-- Final repository organization and project delivery.
+- Validate DAX calculations and KPI accuracy.
+- Review visual fields, aggregations, and tooltips.
+- Verify slicers, filter contexts, navigation, and drill-through.
+- Complete final project documentation and presentation.
+- Prepare the final internship submission.

@@ -1,0 +1,7 @@
+branch_id,total_combinations,buffer_review_cases,high_priority_cases,additional_buffer_units,remaining_shortage_units
+AHM001,30,4,2,18,0.0
+CHN001,30,13,6,96,0.0
+DEL001,30,6,2,28,0.0
+HYD001,30,2,1,4,0.0
+KOL001,30,10,5,63,0.0
+PUN001,30,7,4,25,0.0

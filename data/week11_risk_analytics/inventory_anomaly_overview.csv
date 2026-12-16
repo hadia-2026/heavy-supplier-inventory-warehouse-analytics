@@ -1,0 +1,8 @@
+indicator,risk_category,analysis_level,evaluated_records,flagged_records,flagged_rate_percent
+Inventory Data Quality,Data Quality,Product-Warehouse,180,180,100.0
+Movement Quantity IQR,Statistical Anomaly,Stock Movement,237230,0,0.0
+Temporal Movement Z-Score,Statistical Anomaly,Warehouse-Movement-Month,720,9,1.25
+Inventory-Ledger Balance Mismatch,Data Quality,Product-Warehouse,180,0,0.0
+Balance Transition Inconsistency,Data Quality,Balance Transition,75055,0,0.0
+Potential Inventory Stagnation,Operational Review,Product-Warehouse,180,15,8.333333333333332
+Strategic Inventory Stagnation,Operational Review,Product-Warehouse,180,11,6.111111111111111

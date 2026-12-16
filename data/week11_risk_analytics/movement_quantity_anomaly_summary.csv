@@ -1,0 +1,4 @@
+movement_type,total_movements,evaluated_movements,small_movement_anomalies,large_movement_anomalies,total_anomalies,not_evaluated,anomaly_rate_percent
+ADJUSTMENT,2454,2454,0,0,0,0,0.0
+IN,127611,127611,0,0,0,0,0.0
+OUT,107165,107165,0,0,0,0,0.0

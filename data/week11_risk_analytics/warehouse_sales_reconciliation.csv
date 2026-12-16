@@ -1,0 +1,7 @@
+branch_id,branch_name,total_sales_value,all_sales_revenue,all_sales_units,all_sales_orders,all_sales_profit,delivered_revenue,delivered_units,delivered_orders,delivered_profit,matches_all_sales,matches_delivered_sales,revenue_scope
+DEL001,Delhi Central,3865954470,3865954470,204734,2953,831698750,3500031300,185319,2682,752552770,True,False,All Sales
+PUN001,Pune Distribution,3741098180,3741098180,201749,2972,806367120,3373530010,181633,2668,727155460,True,False,All Sales
+CHN001,Chennai South Hub,5192125100,5192125100,280446,4067,1120470630,4682202010,253921,3677,1011454560,True,False,All Sales
+HYD001,Hyderabad Logistics,3452672510,3452672510,189163,2768,746144820,3077048220,168975,2478,665251070,True,False,All Sales
+KOL001,Kolkata East Depot,4787656160,4787656160,256095,3794,1031868000,4339861320,230868,3413,935144800,True,False,All Sales
+AHM001,Ahmedabad West Hub,4407886140,4407886140,236347,3446,948995070,3986314570,214223,3115,858448080,True,False,All Sales

@@ -1,0 +1,15 @@
+file_name,rows,columns,size_kb,status
+customer_rfm_reconciliation.csv,500,25,116.39,PASS
+customer_rfm_validation.csv,7,2,0.25,PASS
+customer_sales_reconciliation.csv,500,11,38.52,PASS
+customer_revenue_scope_summary.csv,4,3,0.19,PASS
+customer_behavior_thresholds.csv,3,7,0.26,PASS
+customer_behavior_anomaly_summary.csv,5,4,0.22,PASS
+customer_behavior_anomalies.csv,33,26,7.31,PASS
+customer_isolation_anomalies.csv,25,31,7.46,PASS
+customer_anomaly_comparison.csv,4,3,0.16,PASS
+customer_consolidated_risk.csv,500,44,201.1,PASS
+customer_review_summary.csv,5,9,0.69,PASS
+customer_segment_anomaly_summary.csv,9,9,0.74,PASS
+customer_anomaly_overview.csv,8,6,0.65,PASS
+customer_final_validation.csv,25,2,0.91,PASS

@@ -1,0 +1,19 @@
+validation_check,status
+Delivered transaction count,PASS
+Delivered order count,PASS
+Delivered revenue reconciliation,PASS
+Gross profit reconciliation,PASS
+Business rule consistency,PASS
+Quantity and revenue flag agreement,PASS
+Profitability anomaly validation,PASS
+Monthly observation count,PASS
+Eligible monthly observations,PASS
+Monthly anomaly count,PASS
+Demand spike count,PASS
+Demand decline count,PASS
+Product anomaly reconciliation,PASS
+Annual anomaly reconciliation,PASS
+Isolation Forest candidate count,PASS
+Warehouse anomaly reconciliation,PASS
+Order identifier uniqueness,PASS
+Product-month uniqueness,PASS

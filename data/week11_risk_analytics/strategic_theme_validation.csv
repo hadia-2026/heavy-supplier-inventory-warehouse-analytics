@@ -1,0 +1,12 @@
+validation_check,status
+Recommendation count,PASS
+Recommendation identifier uniqueness,PASS
+Risk theme uniqueness,PASS
+Business area coverage,PASS
+Supporting indicator coverage,PASS
+Active indicator reconciliation,PASS
+Recommendation completeness,PASS
+Departmental ownership completeness,PASS
+Priority completeness,PASS
+Critical recommendation count,PASS
+Monitoring consistency,PASS

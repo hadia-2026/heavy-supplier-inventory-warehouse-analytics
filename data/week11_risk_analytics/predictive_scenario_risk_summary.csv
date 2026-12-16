@@ -1,0 +1,5 @@
+scenario,evaluated_combinations,vulnerable_combinations,potential_shortage_units,maximum_shortage_units,vulnerability_rate_percent
+Combined Stress,180,42,212.76073953487202,15.388563966536369,23.333333333333332
+Demand Surge,180,0,0.0,0.0,0.0
+Normal Conditions,180,0,0.0,0.0,0.0
+Supplier Delay,180,1,3.743761262331212,3.743761262331212,0.5555555555555556

@@ -1,0 +1,13 @@
+validation_check,status
+Total indicator count,PASS
+Unique indicator identifiers,PASS
+Business area coverage,PASS
+Risk category coverage,PASS
+Missing values,PASS
+Positive evaluation denominators,PASS
+Non-negative flagged records,PASS
+Flagged records within evaluated population,PASS
+Valid indicator percentages,PASS
+Strategic stagnation subset,PASS
+Customer overlap reconciliation,PASS
+Supplier priority consistency,PASS

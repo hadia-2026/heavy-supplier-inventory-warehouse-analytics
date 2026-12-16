@@ -1,0 +1,6 @@
+indicator,evaluated_records,flagged_records,flagged_rate_percent
+missing_balance_flag,237230,0,0.0
+negative_balance_flag,237230,0,0.0
+zero_balance_flag,237230,0,0.0
+invalid_movement_quantity_flag,237230,0,0.0
+invalid_movement_type_flag,237230,0,0.0

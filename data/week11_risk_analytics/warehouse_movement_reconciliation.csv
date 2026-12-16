@@ -1,0 +1,7 @@
+branch_id,branch_name,stock_in_units,stock_out_units,total_movement_volume,reconstructed_inbound,reconstructed_outbound,reconstructed_throughput,inbound_match,outbound_match,throughput_match
+DEL001,Delhi Central,3453132,169332,3633198,3453132,169332,3622464,True,True,False
+PUN001,Pune Distribution,3415584,165312,3592174,3415584,165312,3580896,True,True,False
+CHN001,Chennai South Hub,3461260,231544,3704118,3461260,231544,3692804,True,True,False
+HYD001,Hyderabad Logistics,3394339,153895,3559884,3394339,153895,3548234,True,True,False
+KOL001,Kolkata East Depot,3328556,210007,3550395,3328556,210007,3538563,True,True,False
+AHM001,Ahmedabad West Hub,3344924,194742,3549848,3344924,194742,3539666,True,True,False

@@ -1,0 +1,8 @@
+validation_check,status
+Customer count,PASS
+Recency reconciliation,PASS
+Frequency reconciliation,PASS
+Monetary reconciliation,PASS
+Average order value reconciliation,PASS
+Last order date reconciliation,PASS
+First order date reconciliation,PASS

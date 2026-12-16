@@ -1,0 +1,5 @@
+revenue_definition,matching_customers,non_matching_customers
+All Sales Excluding GST,12,488
+All Sales Including GST,0,500
+Delivered Sales Excluding GST,500,0
+Delivered Sales Including GST,0,500

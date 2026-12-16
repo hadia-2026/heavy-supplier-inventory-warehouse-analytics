@@ -1,0 +1,8 @@
+validation_check,status
+Benchmark identifiers unique,PASS
+No missing benchmark values,PASS
+Finite numerical benchmarks,PASS
+Business area coverage,PASS
+Scenario benchmark coverage,PASS
+Time intelligence benchmark coverage,PASS
+Product revenue reconciliation,PASS

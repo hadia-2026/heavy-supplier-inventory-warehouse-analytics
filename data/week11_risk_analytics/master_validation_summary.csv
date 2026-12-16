@@ -1,0 +1,11 @@
+validation_area,total_checks,passed_checks,failed_checks,status
+Sales,18,18,0,PASS
+Inventory,30,30,0,PASS
+Warehouse,24,24,0,PASS
+Supplier,29,29,0,PASS
+Customer,25,25,0,PASS
+Consolidated Risk,29,29,0,PASS
+Strategic Recommendations,25,25,0,PASS
+Export Integrity,12,12,0,PASS
+Power BI Benchmarks,7,7,0,PASS
+Dashboard Readiness,15,15,0,PASS

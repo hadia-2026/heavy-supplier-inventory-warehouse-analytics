@@ -1,0 +1,8 @@
+indicator_id,business_area,indicator,risk_category,analysis_level,evaluated_records,flagged_records,source_table,interpretation,flagged_rate_percent
+PRE01,Predictive,High Forecast Error,Predictive Model Uncertainty,Product,30,10,forecast_risk,Product test WAPE above the proposed 15% threshold,33.33333333333333
+PRE02,Predictive,Forecast Baseline Underperformance,Predictive Model Uncertainty,Product,30,13,forecast_risk,Gradient Boosting MAE exceeds baseline MAE,43.333333333333336
+PRE03,Predictive,Unique Products Requiring Forecast Review,Predictive Model Uncertainty,Product,30,16,forecast_risk,Combined forecast uncertainty indicators,53.333333333333336
+PRE04,Predictive,Combined Stress Vulnerability,Scenario Vulnerability,Product-Warehouse,180,42,combined_stress_risk,Potential shortage under hypothetical combined stress,23.333333333333332
+PRE05,Predictive,High Criticality Stress Vulnerability,Scenario Vulnerability,Product-Warehouse,180,20,combined_stress_vulnerabilities,High-criticality combinations vulnerable under stress,11.11111111111111
+PRE06,Predictive,Additional Buffer Review,Operational Review,Product-Warehouse,180,42,replenishment_risk,Combinations requiring proposed inventory buffer adjustments,23.333333333333332
+PRE07,Predictive,Remaining Modeled Shortages,Scenario Vulnerability,Product-Warehouse,180,0,replenishment_risk,Residual modeled shortage after proposed mitigation,0.0

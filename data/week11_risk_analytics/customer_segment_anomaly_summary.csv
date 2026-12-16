@@ -1,0 +1,10 @@
+customer_segment,total_customers,iqr_candidates,isolation_candidates,combined_anomaly_candidates,retention_customers,customers_requiring_review,historical_monetary_value,anomaly_rate_percent
+At Risk High Spend,36,5,4,5,36,36,2313746144.8,13.88888888888889
+At Risk High Value,81,5,5,8,81,81,5644584721.6,9.876543209876543
+At Risk Loyal,33,2,0,2,33,33,1686804890.0,6.0606060606060606
+Champions,103,3,3,3,0,3,7362895068.4,2.912621359223301
+High-Value Active,30,2,1,2,0,2,1876610899.8,6.666666666666667
+Low Engagement,97,15,8,15,0,15,4517358989.8,15.463917525773196
+Loyal Customers,33,0,1,1,0,1,1768553462.0,3.0303030303030303
+Recent Customers,39,0,2,2,0,2,1870995735.4,5.128205128205128
+Regular Customers,48,1,1,1,0,1,2212443250.6,2.083333333333333

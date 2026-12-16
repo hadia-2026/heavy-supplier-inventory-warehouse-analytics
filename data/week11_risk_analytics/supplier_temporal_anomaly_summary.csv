@@ -1,0 +1,9 @@
+supplier_id,supplier_name,total_months,evaluated_months,procurement_spikes,procurement_declines,total_anomalies,maximum_absolute_z_score,anomaly_rate_percent
+SUP0006,Qingdao Distributor Supplies,72,60,1,1,2,3.5295663887034117,3.3333333333333335
+SUP0007,Suzhou Local Vendor Supplies,72,60,2,0,2,3.303637309555725,3.3333333333333335
+SUP0008,Hangzhou OEM Supplies,72,60,0,0,0,2.962481971919324,0.0
+SUP0002,Guangzhou Local Vendor Supplies,72,60,0,0,0,2.923461965995234,0.0
+SUP0005,Tianjin OEM Supplies,72,60,0,0,0,2.8078708889250636,0.0
+SUP0001,Shenzhen OEM Supplies,72,60,0,0,0,2.531103868415653,0.0
+SUP0003,Shanghai Distributor Supplies,72,60,0,0,0,2.4260563866889626,0.0
+SUP0004,Ningbo Distributor Supplies,72,60,0,0,0,2.2211443141365335,0.0

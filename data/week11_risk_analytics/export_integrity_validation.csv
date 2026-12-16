@@ -1,0 +1,13 @@
+validation_check,status
+Analytical dataset count,PASS
+Export manifest count,PASS
+Master inventory count,PASS
+Unique file names,PASS
+No missing required files,PASS
+All expected files evaluated,PASS
+All files exist,PASS
+All file dimensions match,PASS
+All column structures match,PASS
+All exported contents match,PASS
+No failed export validations,PASS
+Complete file traceability,PASS

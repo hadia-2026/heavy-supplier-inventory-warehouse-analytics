@@ -1,0 +1,6 @@
+indicator,evaluated_customers,flagged_customers,anomaly_rate_percent
+high_recency_flag,500,24,4.8
+low_frequency_flag,500,0,0.0
+high_frequency_flag,500,4,0.8
+low_order_value_flag,500,1,0.2
+high_order_value_flag,500,4,0.8

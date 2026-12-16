@@ -1,0 +1,18 @@
+indicator_id,business_area,indicator,risk_category,analysis_level,evaluated_records,flagged_records,source_table,interpretation,flagged_rate_percent
+SAL01,Sales,Sales Order Isolation Forest,Statistical Anomaly,Delivered Sales Order,18033,181,sales_order_anomaly_analysis,Unusual historical sales order characteristics,1.003715410636056
+SAL02,Sales,Monthly Product Demand Anomalies,Statistical Anomaly,Product-Month,1800,27,monthly_demand_anomalies,Unusual historical monthly demand fluctuations,1.5
+INV01,Inventory,Inventory Data Quality Review,Data Quality,Product-Warehouse,180,180,inventory_consolidated_risk,Recorded stock requires threshold and unit verification,100.0
+INV02,Inventory,Temporal Stock Movement Anomalies,Statistical Anomaly,Warehouse-Movement Type-Month,720,9,temporal_stock_movement_anomalies,Unusual historical inbound or outbound activity,1.25
+INV03,Inventory,Inventory Stagnation Review,Operational Review,Product-Warehouse,180,15,inventory_consolidated_risk,Potential inventory stagnation,8.333333333333332
+INV04,Inventory,Strategic Stagnation Review,Operational Review,Product-Warehouse,180,11,inventory_consolidated_risk,Strategically important stagnation cases,6.111111111111111
+WAR01,Warehouse,Warehouse Efficiency Review,Operational Review,Warehouse,6,1,warehouse_consolidated_risk,Relative warehouse efficiency weakness,16.666666666666664
+SUP01,Supplier,Procurement Business Rules,Data Quality,Purchase Order,24000,0,procurement_rule_summary,Procurement value and date inconsistencies,0.0
+SUP02,Supplier,Procurement Value Anomalies,Statistical Anomaly,Received Purchase Order,21630,503,procurement_anomaly_analysis,Unusually high or low procurement values,2.325473878871937
+SUP03,Supplier,Extreme Delivery Delay,Statistical Anomaly,Late Purchase Order,3267,0,procurement_anomaly_analysis,Unusually long delays among late received orders,0.0
+SUP04,Supplier,Temporal Procurement Anomalies,Statistical Anomaly,Supplier-Month,480,4,monthly_supplier_procurement,Unusual historical procurement fluctuations,0.8333333333333334
+SUP05,Supplier,Supplier Performance Review,Operational Review,Supplier,8,5,supplier_consolidated_risk,One or more relative supplier performance weaknesses,62.5
+SUP06,Supplier,High Priority Supplier Review,Operational Review,Supplier,8,2,supplier_consolidated_risk,Multiple relative supplier performance weaknesses,25.0
+CUS01,Customer,Combined Customer Behavioral Anomalies,Statistical Anomaly,Customer,500,39,customer_consolidated_risk,Unique customers flagged by IQR or Isolation Forest,7.8
+CUS02,Customer,Customer Retention Review,Operational Review,Customer,500,150,customer_consolidated_risk,Historical RFM retention priorities,30.0
+CUS03,Customer,Unique Customers Requiring Review,Operational Review,Customer,500,174,customer_consolidated_risk,Combined retention and behavioral review population,34.8
+CUS04,Customer,High Priority Retention Review,Operational Review,Customer,500,9,customer_consolidated_risk,Retention priorities with unusual inactivity,1.7999999999999998

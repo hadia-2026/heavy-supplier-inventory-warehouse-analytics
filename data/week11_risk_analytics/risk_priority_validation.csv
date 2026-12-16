@@ -1,0 +1,13 @@
+validation_check,status
+Total risk indicators,PASS
+Unique indicator identifiers,PASS
+Priority classification completeness,PASS
+Priority reason completeness,PASS
+Priority distribution,PASS
+Critical inventory data quality indicator,PASS
+High-priority indicator consistency,PASS
+Monitoring classification consistency,PASS
+Indicators requiring review,PASS
+Priority register completeness,PASS
+Priority matrix reconciliation,PASS
+Priority share reconciliation,PASS

@@ -1,0 +1,25 @@
+validation_check,status
+Warehouse count,PASS
+Warehouse identifier uniqueness,PASS
+Historical revenue scope,PASS
+Historical throughput scope,PASS
+Inbound volume reconciliation,PASS
+Outbound volume reconciliation,PASS
+Delivered revenue reconciliation,PASS
+Delivered profit reconciliation,PASS
+Delivered order reconciliation,PASS
+Delivered units reconciliation,PASS
+Standardized throughput reconciliation,PASS
+Historical bottleneck signals,PASS
+Comparative efficiency signals,PASS
+Warehouses requiring efficiency review,PASS
+Multiple efficiency weaknesses,PASS
+Delhi Central efficiency review,PASS
+Delhi Central sales density flag,PASS
+Sales order anomaly reconciliation,PASS
+Inventory data quality reconciliation,PASS
+Potential stagnation reconciliation,PASS
+Strategic stagnation reconciliation,PASS
+Temporal anomaly reconciliation,PASS
+Review priority completeness,PASS
+Recommendation completeness,PASS

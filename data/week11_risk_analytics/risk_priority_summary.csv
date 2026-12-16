@@ -1,0 +1,5 @@
+review_priority,indicator_count,business_areas,unique_risk_themes,indicator_share_percent,priority_rank
+Critical,1,1,1,4.166666666666666,1
+High,6,5,6,25.0,2
+Medium,14,5,12,58.333333333333336,3
+Monitoring,3,2,3,12.5,4

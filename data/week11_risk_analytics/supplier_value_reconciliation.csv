@@ -1,0 +1,9 @@
+supplier_id,supplier_name,total_procurement_value,all_procurement_value,received_procurement_value,cancelled_procurement_value,matches_all_orders,matches_received_orders,procurement_value_scope
+SUP0001,Shenzhen OEM Supplies,55642967177.5622,55642967177.5622,50260073313.330605,5382893864.231598,True,False,All Purchase Orders
+SUP0002,Guangzhou Local Vendor Supplies,53275953255.0626,53275953255.0626,48053000471.6536,5222952783.408997,True,False,All Purchase Orders
+SUP0003,Shanghai Distributor Supplies,55639766617.978,55639766617.978004,49945183139.974,5694583478.004005,True,False,All Purchase Orders
+SUP0004,Ningbo Distributor Supplies,54060209220.9282,54060209220.9282,48454677310.8096,5605531910.118599,True,False,All Purchase Orders
+SUP0005,Tianjin OEM Supplies,57021219035.6846,57021219035.6846,51293977711.7524,5727241323.932198,True,False,All Purchase Orders
+SUP0006,Qingdao Distributor Supplies,55093574928.9478,55093574928.9478,49827763334.6372,5265811594.3106,True,False,All Purchase Orders
+SUP0007,Suzhou Local Vendor Supplies,55597719405.906,55597719405.906,49749990313.723404,5847729092.182594,True,False,All Purchase Orders
+SUP0008,Hangzhou OEM Supplies,55354898598.8158,55354898598.8158,50017748313.0332,5337150285.7826,True,False,All Purchase Orders

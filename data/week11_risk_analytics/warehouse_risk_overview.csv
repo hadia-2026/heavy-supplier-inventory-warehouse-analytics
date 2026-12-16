@@ -1,0 +1,6 @@
+indicator,risk_category,analysis_level,evaluated_records,flagged_records,flagged_rate_percent
+Comparative Efficiency Review,Operational Review,Warehouse,6,1,16.666666666666664
+Multiple Efficiency Weaknesses,Operational Review,Warehouse,6,0,0.0
+Strategic Inventory Review,Operational Review,Warehouse,6,6,100.0
+Warehouse Data Quality Review,Data Quality,Warehouse,6,6,100.0
+Historical Temporal Movement Anomalies,Statistical Anomaly,Warehouse,6,6,100.0

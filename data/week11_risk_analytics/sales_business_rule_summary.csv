@@ -1,0 +1,11 @@
+validation_rule,flagged_transactions,flagged_percentage,status
+invalid_quantity_flag,0,0.0,PASS
+invalid_price_flag,0,0.0,PASS
+invalid_cost_flag,0,0.0,PASS
+revenue_mismatch_flag,0,0.0,PASS
+gst_mismatch_flag,0,0.0,PASS
+grand_total_mismatch_flag,0,0.0,PASS
+cost_mismatch_flag,0,0.0,PASS
+profit_mismatch_flag,0,0.0,PASS
+margin_mismatch_flag,0,0.0,PASS
+invalid_delivery_date_flag,0,0.0,PASS

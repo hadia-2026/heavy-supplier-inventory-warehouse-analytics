@@ -1,0 +1,31 @@
+validation_check,status
+Inventory combination count,PASS
+Inventory key uniqueness,PASS
+Stock movement record count,PASS
+Stock movement identifier uniqueness,PASS
+Above maximum stock count,PASS
+Extreme threshold discrepancy count,PASS
+Inventory data quality review count,PASS
+Eligible movement quantity observations,PASS
+Movement quantity anomalies,PASS
+Monthly movement observation count,PASS
+Eligible temporal observations,PASS
+Temporal anomaly count,PASS
+Temporal movement spike count,PASS
+Temporal movement decline count,PASS
+Negative running balances,PASS
+Zero running balances,PASS
+Missing running balances,PASS
+Invalid movement quantities,PASS
+Inventory-ledger mismatches,PASS
+Inventory ledger coverage,PASS
+Timestamp-level observation count,PASS
+Eligible balance transitions,PASS
+Balance transition anomalies,PASS
+Potential stagnation cases,PASS
+Class A stagnation cases,PASS
+High-criticality stagnation cases,PASS
+Strategic stagnation cases,PASS
+Warehouse inventory reconciliation,PASS
+Warehouse temporal anomaly reconciliation,PASS
+Warehouse strategic risk reconciliation,PASS

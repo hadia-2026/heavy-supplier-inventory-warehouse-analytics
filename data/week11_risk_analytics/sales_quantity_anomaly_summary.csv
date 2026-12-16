@@ -1,0 +1,31 @@
+product_id,product_name,total_transactions,low_quantity_anomalies,high_quantity_anomalies,total_quantity_anomalies,anomaly_rate_percent
+P001,Hydraulic Pump HP-300,3948,0,0,0,0.0
+P002,Engine Oil Filter OF-90,3901,0,0,0,0.0
+P003,Air Filter AF-120,3989,0,0,0,0.0
+P004,Track Chain TC-45,3856,0,0,0,0.0
+P005,Fuel Injector FI-220,3896,0,0,0,0.0
+P006,Alternator ALT-500,3986,0,0,0,0.0
+P007,Hydraulic Hose HH-60,3983,0,0,0,0.0
+P008,Bucket Tooth BT-10,3897,0,0,0,0.0
+P009,Starter Motor SM-700,3829,0,0,0,0.0
+P010,Turbocharger TB-900,3980,0,0,0,0.0
+P011,Hydraulic Cylinder HC-200,4030,0,0,0,0.0
+P012,Brake Pad BP-40,3989,0,0,0,0.0
+P013,Seal Kit SK-15,3828,0,0,0,0.0
+P014,Transmission Assembly TA-800,3889,0,0,0,0.0
+P015,Engine Block EB-600,3851,0,0,0,0.0
+P016,Radiator RD-250,4006,0,0,0,0.0
+P017,Fan Belt FB-30,3988,0,0,0,0.0
+P018,Wheel Rim WR-24,3889,0,0,0,0.0
+P019,Swing Motor SWM-350,3955,0,0,0,0.0
+P020,Pivot Pin PP-12,3892,0,0,0,0.0
+P021,Boom Cylinder BC-400,3936,0,0,0,0.0
+P022,Control Valve CV-75,3924,0,0,0,0.0
+P023,Idler Wheel IW-55,3835,0,0,0,0.0
+P024,Track Roller TR-60,3815,0,0,0,0.0
+P025,Cabin Glass CG-20,3942,0,0,0,0.0
+P026,Grease Cartridge GC-5,3888,0,0,0,0.0
+P027,O-Ring Set OR-50,3896,0,0,0,0.0
+P028,Light Assembly LA-18,3936,0,0,0,0.0
+P029,Pressure Sensor PS-90,3973,0,0,0,0.0
+P030,Fuel Pump FP-350,3929,0,0,0,0.0

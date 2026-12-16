@@ -1,0 +1,7 @@
+indicator,risk_category,analysis_level,evaluated_records,flagged_records,flagged_rate_percent
+Procurement Business Rules,Data Quality,Purchase Order,24000,0,0.0
+Procurement Value IQR,Statistical Anomaly,Received Purchase Order,21630,503,2.325473878871937
+Extreme Delivery Delay,Statistical Anomaly,Late Purchase Order,3267,0,0.0
+Temporal Procurement Anomaly,Statistical Anomaly,Supplier-Month,480,4,0.8333333333333334
+Supplier Performance Review,Operational Review,Supplier,8,5,62.5
+High Priority Supplier Review,Operational Review,Supplier,8,2,25.0

@@ -1,0 +1,12 @@
+file_name,rows,columns,size_kb,status
+master_export_inventory.csv,110,5,7.56,PASS
+master_content_audit.csv,110,12,8.16,PASS
+export_integrity_validation.csv,12,2,0.38,PASS
+powerbi_reference_benchmarks.csv,72,5,4.61,PASS
+powerbi_monthly_revenue_benchmarks.csv,72,7,6.2,PASS
+powerbi_product_benchmarks.csv,30,6,1.94,PASS
+powerbi_benchmark_validation.csv,7,2,0.26,PASS
+dashboard_readiness_validation.csv,15,2,0.51,PASS
+dashboard_kpi_reference.csv,9,2,0.28,PASS
+master_validation_summary.csv,10,5,0.34,PASS
+week11_final_validation.csv,20,2,0.71,PASS

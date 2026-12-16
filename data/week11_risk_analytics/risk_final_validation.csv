@@ -1,0 +1,30 @@
+validation_check,status
+Historical indicator validation,PASS
+Risk priority validation,PASS
+Historical indicator count,PASS
+Predictive indicator count,PASS
+Consolidated indicator count,PASS
+Indicator identifier uniqueness,PASS
+Business area distribution,PASS
+Risk category distribution,PASS
+Unique risk themes,PASS
+Missing register values,PASS
+Positive evaluation denominators,PASS
+Flagged records within valid range,PASS
+Indicator rate accuracy,PASS
+Indicators requiring review,PASS
+Indicators without flagged cases,PASS
+Critical priority indicators,PASS
+High priority indicators,PASS
+Medium priority indicators,PASS
+Monitoring indicators,PASS
+Forecast review products,PASS
+Combined stress vulnerabilities,PASS
+High criticality buffer cases,PASS
+Additional buffer units,PASS
+Remaining modeled shortages,PASS
+Customer review population,PASS
+Source table completeness,PASS
+Review owner completeness,PASS
+Evidence basis completeness,PASS
+Priority justification completeness,PASS

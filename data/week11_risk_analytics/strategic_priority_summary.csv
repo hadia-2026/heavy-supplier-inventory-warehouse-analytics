@@ -1,0 +1,5 @@
+review_priority,priority_rank,recommendation_count,supporting_indicators
+Critical,1,1,1
+High,2,6,12
+Medium,3,8,10
+Monitoring,4,1,1

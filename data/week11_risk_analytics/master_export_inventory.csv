@@ -1,0 +1,111 @@
+business_area,file_name,file_type,expected_rows,expected_columns
+Sales,sales_anomaly_overview.csv,Analytical Dataset,6,6
+Sales,sales_business_rule_summary.csv,Analytical Dataset,10,4
+Sales,sales_quantity_anomaly_summary.csv,Analytical Dataset,30,7
+Sales,sales_profitability_assessment.csv,Analytical Dataset,30,11
+Sales,monthly_demand_anomaly_analysis.csv,Analytical Dataset,2160,18
+Sales,monthly_demand_anomalies.csv,Analytical Dataset,27,18
+Sales,product_demand_anomaly_summary.csv,Analytical Dataset,30,14
+Sales,annual_demand_anomaly_summary.csv,Analytical Dataset,5,6
+Sales,monthly_anomaly_concentration.csv,Analytical Dataset,60,6
+Sales,sales_order_anomaly_analysis.csv,Analytical Dataset,18033,18
+Sales,sales_order_anomalies.csv,Analytical Dataset,181,18
+Sales,sales_isolation_comparison.csv,Analytical Dataset,2,11
+Sales,sales_sensitivity_summary.csv,Analytical Dataset,4,6
+Sales,warehouse_sales_anomaly_summary.csv,Analytical Dataset,6,10
+Sales,sales_final_validation.csv,Analytical Dataset,18,2
+Inventory,inventory_anomaly_overview.csv,Analytical Dataset,7,6
+Inventory,inventory_consolidated_risk.csv,Analytical Dataset,180,65
+Inventory,inventory_rule_summary.csv,Analytical Dataset,7,4
+Inventory,warehouse_inventory_quality.csv,Analytical Dataset,6,10
+Inventory,warehouse_inventory_risk_summary.csv,Analytical Dataset,6,16
+Inventory,stock_movement_quantity_analysis.csv,Analytical Dataset,237230,10
+Inventory,movement_quantity_thresholds.csv,Analytical Dataset,90,10
+Inventory,stock_movement_quantity_anomalies.csv,Analytical Dataset,0,21
+Inventory,movement_quantity_anomaly_summary.csv,Analytical Dataset,3,8
+Inventory,monthly_stock_movement_analysis.csv,Analytical Dataset,864,18
+Inventory,temporal_stock_movement_anomalies.csv,Analytical Dataset,9,18
+Inventory,warehouse_temporal_anomaly_summary.csv,Analytical Dataset,12,10
+Inventory,stock_balance_summary.csv,Analytical Dataset,5,4
+Inventory,inventory_balance_reconciliation.csv,Analytical Dataset,180,13
+Inventory,stock_balance_transition_anomalies.csv,Analytical Dataset,0,13
+Inventory,stock_balance_validation_overview.csv,Analytical Dataset,5,4
+Inventory,inventory_stagnation_cases.csv,Analytical Dataset,15,57
+Inventory,warehouse_stagnation_summary.csv,Analytical Dataset,6,10
+Inventory,inventory_final_validation.csv,Analytical Dataset,30,2
+Warehouse,warehouse_sales_reconciliation.csv,Analytical Dataset,6,14
+Warehouse,warehouse_movement_reconciliation.csv,Analytical Dataset,6,11
+Warehouse,warehouse_throughput_scope.csv,Analytical Dataset,6,17
+Warehouse,warehouse_standardized_efficiency.csv,Analytical Dataset,6,31
+Warehouse,warehouse_deviation_benchmarks.csv,Analytical Dataset,3,4
+Warehouse,warehouse_consolidated_risk.csv,Analytical Dataset,6,51
+Warehouse,warehouse_risk_overview.csv,Analytical Dataset,5,6
+Warehouse,warehouse_final_validation.csv,Analytical Dataset,24,2
+Supplier,supplier_reconciliation.csv,Analytical Dataset,8,28
+Supplier,supplier_reconciliation_validation.csv,Analytical Dataset,9,2
+Supplier,supplier_lead_time_reconciliation.csv,Analytical Dataset,8,13
+Supplier,supplier_lead_time_validation.csv,Analytical Dataset,4,2
+Supplier,supplier_value_reconciliation.csv,Analytical Dataset,8,9
+Supplier,procurement_rule_summary.csv,Analytical Dataset,5,4
+Supplier,procurement_anomaly_analysis.csv,Analytical Dataset,21630,31
+Supplier,procurement_value_thresholds.csv,Analytical Dataset,8,7
+Supplier,procurement_value_anomalies.csv,Analytical Dataset,503,23
+Supplier,procurement_delay_thresholds.csv,Analytical Dataset,8,7
+Supplier,procurement_delay_anomalies.csv,Analytical Dataset,0,31
+Supplier,supplier_procurement_anomaly_summary.csv,Analytical Dataset,8,13
+Supplier,monthly_supplier_procurement.csv,Analytical Dataset,576,18
+Supplier,temporal_procurement_anomalies.csv,Analytical Dataset,4,18
+Supplier,supplier_temporal_anomaly_summary.csv,Analytical Dataset,8,9
+Supplier,supplier_consolidated_risk.csv,Analytical Dataset,8,48
+Supplier,supplier_anomaly_overview.csv,Analytical Dataset,6,6
+Supplier,supplier_final_validation.csv,Analytical Dataset,29,2
+Customer,customer_rfm_reconciliation.csv,Analytical Dataset,500,25
+Customer,customer_rfm_validation.csv,Analytical Dataset,7,2
+Customer,customer_sales_reconciliation.csv,Analytical Dataset,500,11
+Customer,customer_revenue_scope_summary.csv,Analytical Dataset,4,3
+Customer,customer_behavior_thresholds.csv,Analytical Dataset,3,7
+Customer,customer_behavior_anomaly_summary.csv,Analytical Dataset,5,4
+Customer,customer_behavior_anomalies.csv,Analytical Dataset,33,26
+Customer,customer_isolation_anomalies.csv,Analytical Dataset,25,31
+Customer,customer_anomaly_comparison.csv,Analytical Dataset,4,3
+Customer,customer_consolidated_risk.csv,Analytical Dataset,500,44
+Customer,customer_review_summary.csv,Analytical Dataset,5,9
+Customer,customer_segment_anomaly_summary.csv,Analytical Dataset,9,9
+Customer,customer_anomaly_overview.csv,Analytical Dataset,8,6
+Customer,customer_final_validation.csv,Analytical Dataset,25,2
+Consolidated Risk,historical_risk_indicators.csv,Analytical Dataset,17,10
+Consolidated Risk,historical_risk_validation.csv,Analytical Dataset,12,2
+Consolidated Risk,forecast_risk.csv,Analytical Dataset,30,19
+Consolidated Risk,forecast_review_products.csv,Analytical Dataset,16,19
+Consolidated Risk,predictive_scenario_risk_summary.csv,Analytical Dataset,4,6
+Consolidated Risk,combined_stress_risk.csv,Analytical Dataset,180,26
+Consolidated Risk,combined_stress_vulnerabilities.csv,Analytical Dataset,42,27
+Consolidated Risk,replenishment_risk.csv,Analytical Dataset,180,32
+Consolidated Risk,warehouse_predictive_risk_summary.csv,Analytical Dataset,6,6
+Consolidated Risk,predictive_risk_indicators.csv,Analytical Dataset,7,10
+Consolidated Risk,consolidated_risk_register.csv,Analytical Dataset,24,17
+Consolidated Risk,risk_area_summary.csv,Analytical Dataset,6,5
+Consolidated Risk,risk_category_summary.csv,Analytical Dataset,5,4
+Consolidated Risk,risk_priority_summary.csv,Analytical Dataset,4,6
+Consolidated Risk,risk_priority_matrix.csv,Analytical Dataset,6,5
+Consolidated Risk,priority_risk_register.csv,Analytical Dataset,7,17
+Consolidated Risk,risk_priority_validation.csv,Analytical Dataset,12,2
+Consolidated Risk,risk_final_validation.csv,Analytical Dataset,29,2
+Strategic Recommendations,strategic_recommendations.csv,Analytical Dataset,16,12
+Strategic Recommendations,strategic_priority_summary.csv,Analytical Dataset,4,4
+Strategic Recommendations,strategic_theme_validation.csv,Analytical Dataset,11,2
+Strategic Recommendations,strategic_kpi_definitions.csv,Analytical Dataset,16,14
+Strategic Recommendations,strategic_implementation_plan.csv,Analytical Dataset,16,29
+Strategic Recommendations,implementation_roadmap_summary.csv,Analytical Dataset,4,6
+Strategic Recommendations,implementation_validation.csv,Analytical Dataset,14,2
+Strategic Recommendations,executive_business_recommendations.csv,Analytical Dataset,6,10
+Strategic Recommendations,executive_priority_actions.csv,Analytical Dataset,7,14
+Strategic Recommendations,executive_validation.csv,Analytical Dataset,12,2
+Strategic Recommendations,strategic_final_validation.csv,Analytical Dataset,25,2
+Export Documentation,sales_export_manifest.csv,Export Manifest,15,5
+Export Documentation,inventory_export_manifest.csv,Export Manifest,19,5
+Export Documentation,warehouse_export_manifest.csv,Export Manifest,8,5
+Export Documentation,supplier_export_manifest.csv,Export Manifest,18,5
+Export Documentation,customer_export_manifest.csv,Export Manifest,14,5
+Export Documentation,consolidated_risk_export_manifest.csv,Export Manifest,18,5
+Export Documentation,strategic_export_manifest.csv,Export Manifest,11,5

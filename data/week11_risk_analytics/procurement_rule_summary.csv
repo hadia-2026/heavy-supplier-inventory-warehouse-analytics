@@ -1,0 +1,6 @@
+indicator,evaluated_orders,flagged_orders,flagged_rate_percent
+invalid_procurement_value_flag,24000,0,0.0
+procurement_value_mismatch_flag,24000,0,0.0
+invalid_expected_date_flag,24000,0,0.0
+invalid_received_date_flag,24000,0,0.0
+cancelled_receipt_date_flag,24000,0,0.0

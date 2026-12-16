@@ -1,0 +1,5 @@
+detection_category,customer_count,customer_share_percent
+Neither Method,461,92.2
+Both Methods,19,3.8
+IQR Only,14,2.8000000000000003
+Isolation Forest Only,6,1.2

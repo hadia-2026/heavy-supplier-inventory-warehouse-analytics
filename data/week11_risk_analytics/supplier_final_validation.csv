@@ -1,0 +1,30 @@
+validation_check,status
+Supplier count,PASS
+Supplier identifier uniqueness,PASS
+Purchase order count,PASS
+Purchase order identifier uniqueness,PASS
+Received purchase order count,PASS
+Cancelled purchase order count,PASS
+On-time delivery count,PASS
+Late delivery count,PASS
+Early delivery count,PASS
+Historical supplier reconciliation,PASS
+Historical lead-time reconciliation,PASS
+Historical procurement value scope,PASS
+Received procurement value,PASS
+Procurement business rule anomalies,PASS
+Eligible procurement value observations,PASS
+Procurement value anomaly count,PASS
+Eligible late purchase orders,PASS
+Extreme delivery delay anomalies,PASS
+Maximum recorded delivery delay,PASS
+Monthly procurement observation count,PASS
+Eligible monthly procurement observations,PASS
+Temporal procurement anomalies,PASS
+Procurement spike count,PASS
+Procurement decline count,PASS
+Suppliers affected by temporal anomalies,PASS
+Procurement contribution reconciliation,PASS
+Supplier review priority completeness,PASS
+High priority classification consistency,PASS
+Supplier recommendation completeness,PASS

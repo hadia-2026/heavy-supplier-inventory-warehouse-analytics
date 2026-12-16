@@ -1,0 +1,73 @@
+business_area,measure,expected_value,unit,filter_scope
+Customer,At-Risk Customer Value Share,32.970322044092235,Percent,All Data
+Customer,At-Risk Customers,150.0,Count,All Data
+Customer,Historical RFM Customer Value,29253993162.4,Currency,All Data
+Customer,Total Customers,500.0,Count,All Data
+Inventory,Inbound Stock Units,20397795.0,Units,All Data
+Inventory,Outbound Stock Units,1124832.0,Units,All Data
+Inventory,Potential Stagnation Combinations,15.0,Count,All Data
+Inventory,Potential Stagnation Rate,8.333333333333332,Percent,All Data
+Inventory,Stock Threshold Exceedance Rate,100.0,Percent,All Data
+Inventory,Total Inventory Combinations,180.0,Count,All Data
+Predictive,Additional Buffer Units,234.0,Units,All Data
+Predictive,Average Recommended Reorder Point,97.91111111111111,Units,All Data
+Predictive,Forecast Demand,48511.23617421402,Units,All Data
+Predictive,Gradient Boosting Forecast Bias,1.319550906300952,Percent,All Data
+Predictive,Gradient Boosting MAE,74.95125454140737,Units,All Data
+Predictive,Gradient Boosting Predicted Demand,202495.22805031494,Units,All Data
+Predictive,Gradient Boosting RMSE,93.1439192738325,Units,All Data
+Predictive,Gradient Boosting WAPE,13.500811393542742,Percent,All Data
+Predictive,Historical Test Demand,199858.0,Units,All Data
+Predictive,Moving Average WAPE,13.530565034507832,Percent,All Data
+Predictive,Potential Shortage Units,212.76073953487202,Units,Scenario: Combined Stress
+Predictive,Potential Shortage Units,0.0,Units,Scenario: Demand Surge
+Predictive,Potential Shortage Units,0.0,Units,Scenario: Normal Conditions
+Predictive,Potential Shortage Units,3.743761262331212,Units,Scenario: Supplier Delay
+Predictive,Remaining Shortage Units,0.0,Units,All Data
+Predictive,Scenario Vulnerability Rate,23.333333333333332,Percent,Scenario: Combined Stress
+Predictive,Scenario Vulnerability Rate,0.0,Percent,Scenario: Demand Surge
+Predictive,Scenario Vulnerability Rate,0.0,Percent,Scenario: Normal Conditions
+Predictive,Scenario Vulnerability Rate,0.5555555555555556,Percent,Scenario: Supplier Delay
+Predictive,Vulnerable Combinations,42.0,Count,Scenario: Combined Stress
+Predictive,Vulnerable Combinations,0.0,Count,Scenario: Demand Surge
+Predictive,Vulnerable Combinations,0.0,Count,Scenario: Normal Conditions
+Predictive,Vulnerable Combinations,1.0,Count,Scenario: Supplier Delay
+Product,Active Products,30.0,Count,All Data
+Product,Class A Products,9.0,Count,All Data
+Product,Class B Products,7.0,Count,All Data
+Product,Class C Products,14.0,Count,All Data
+Product,Fast-Moving Products,8.0,Count,All Data
+Product,Medium-Moving Products,14.0,Count,All Data
+Product,Slow-Moving Products,8.0,Count,All Data
+Product,Total Products,30.0,Count,All Data
+Sales,Active Purchasing Customers,500.0,Count,All Data
+Sales,Average Order Value,1273165.1655298618,Currency,All Data
+Sales,Average Selling Price,18591.191492049405,Currency,All Data
+Sales,Cost-to-Revenue Ratio,78.43978635777317,Percent,All Data
+Sales,Estimated Gross Margin,21.560213642226817,Percent,All Data
+Sales,Estimated Gross Profit,4950006740.0,Currency,All Data
+Sales,Estimated Total Cost,18008980690.0,Currency,All Data
+Sales,Month-over-Month Revenue Growth,-3.8139082366335786,Percent,December 2024
+Sales,Previous Month Revenue,296573470.0,Currency,December 2024
+Sales,Previous Year Revenue,310497600.0,Currency,December 2024
+Sales,Sales Order Cancellation Rate,9.835,Percent,All Data
+Sales,Total Cancelled Orders,1967.0,Count,All Data
+Sales,Total Delivered Orders,18033.0,Count,All Data
+Sales,Total Sales Revenue,22958987430.0,Currency,All Data
+Sales,Total Sales Revenue,285262430.0,Currency,December 2024
+Sales,Total Units Sold,1234939.0,Units,All Data
+Sales,Year-over-Year Revenue Growth,-8.127331741050492,Percent,December 2024
+Sales,Year-to-Date Revenue,3677995560.0,Currency,December 2024
+Supplier,Average Actual Lead Time,17.91470180305132,Days,All Data
+Supplier,Average Delivery Delay,0.5127138233934351,Days,All Data
+Supplier,Received Procurement Value,397602413908.914,Currency,All Data
+Supplier,Supplier Cancellation Rate,9.875,Percent,All Data
+Supplier,Supplier Late Delivery Rate,15.104022191400832,Percent,All Data
+Supplier,Supplier On-Time Delivery Rate,80.40684234858992,Percent,All Data
+Supplier,Total Purchase Orders,24000.0,Count,All Data
+Warehouse,Operating Cost Ratio,60.721389738938555,Percent,All Data
+Warehouse,Sales per Employee,55189873.629807696,Currency,All Data
+Warehouse,Total Bottleneck Signals,10.0,Count,All Data
+Warehouse,Total Warehouse Throughput,21522627.0,Units,All Data
+Warehouse,Total Warehouses,6.0,Count,All Data
+Warehouse,Warehouse Throughput Density,95.19916401273885,Units per Sqft,All Data

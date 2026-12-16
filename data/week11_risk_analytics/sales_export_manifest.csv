@@ -1,0 +1,16 @@
+file_name,rows,columns,size_kb,status
+sales_anomaly_overview.csv,6,6,0.64,PASS
+sales_business_rule_summary.csv,10,4,0.39,PASS
+sales_quantity_anomaly_summary.csv,30,7,1.32,PASS
+sales_profitability_assessment.csv,30,11,3.67,PASS
+monthly_demand_anomaly_analysis.csv,2160,18,403.27,PASS
+monthly_demand_anomalies.csv,27,18,5.87,PASS
+product_demand_anomaly_summary.csv,30,14,3.58,PASS
+annual_demand_anomaly_summary.csv,5,6,0.27,PASS
+monthly_anomaly_concentration.csv,60,6,1.73,PASS
+sales_order_anomaly_analysis.csv,18033,18,2881.95,PASS
+sales_order_anomalies.csv,181,18,28.95,PASS
+sales_isolation_comparison.csv,2,11,0.54,PASS
+sales_sensitivity_summary.csv,4,6,0.35,PASS
+warehouse_sales_anomaly_summary.csv,6,10,0.94,PASS
+sales_final_validation.csv,18,2,0.62,PASS
