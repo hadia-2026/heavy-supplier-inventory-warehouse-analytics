@@ -1,34 +1,64 @@
 # Heavy Supplier, Inventory & Warehouse Analytics
 
+**CadetX Data Science Internship | 12-week individual project | 2026**
+
+An end-to-end supply chain analytics project combining Python, statistical analysis, machine learning and Power BI to transform historical operational data into actionable business insights.
+
+**Project status:** All 12 planned development and documentation stages are complete. Final repository update and internship submission are the remaining administrative steps.
+
 ## Project Overview
 
-This project is a comprehensive 12-week Data Science internship project conducted as part of the CadetX Data Science program.
+This project integrates 12 interconnected datasets covering sales, products, inventory, warehouse operations, procurement, suppliers, customers, invoices and payments. The solution connects descriptive, diagnostic, predictive and prescriptive analytics in an interactive eight-page Power BI report.
 
-The project integrates historical warehouse, inventory, supplier, product, sales, and customer data to develop an analytical framework supporting operational efficiency, predictive analytics, and strategic business decision-making.
+The historical sales analysis covers January 2019–December 2024. Q1 2025 forecasting is a historical out-of-sample planning exercise based on the December 2024 cutoff, rather than a live forecast for the present day.
 
-## Project Problem
+## Business Problem and Proposed Solution
 
-Warehouse and supply chain operations generate large volumes of interconnected data. When this information is stored and analyzed independently, businesses face difficulties understanding operational performance and making informed decisions.
+Supply chain and warehouse operations generate large volumes of interconnected data. Analyzing these sources in isolation makes it difficult to establish which products drive business value, identify inventory and supplier risks, forecast demand and prioritize operational improvements.
 
-The project addresses the following business questions:
-
-- Which products generate the highest sales and profitability?
-- Which products are fast-moving or slow-moving?
-- Are inventory levels appropriate for business demand?
-- Which warehouses require operational improvements?
-- Which suppliers demonstrate reliable delivery performance?
-- Where do supplier dependencies and operational risks exist?
-- Which customers contribute the most business value?
-- Which customer segments require retention strategies?
-- How can future product demand be forecasted?
-- How can potential stockout exposure and replenishment requirements be assessed?
-- How can management monitor operational performance through an integrated dashboard?
+| Business problem | Analytical solution |
+|---|---|
+| Fragmented operational information | Clean, validate and integrate source datasets into reusable analytical tables. |
+| Limited visibility into product performance | ABC classification, revenue and profitability analysis, and relative movement segmentation. |
+| Unreliable inventory thresholds and potential stagnation | Stock balance validation, movement-based health indicators and targeted inventory review. |
+| Uneven warehouse performance | Relative throughput, productivity and operational bottleneck benchmarking. |
+| Supplier delivery delays and sourcing dependencies | Supplier performance scorecards, lead-time analysis and procurement dependency assessment. |
+| Customer value concentration and retention risk | RFM segmentation and prioritized retention strategies. |
+| Uncertain future demand and replenishment needs | Baseline and machine-learning forecast comparison, warehouse demand allocation, safety stock and reorder-point planning. |
+| Limited visibility into unusual business patterns | Statistical and machine-learning anomaly detection, consolidated risk register and strategic recommendations. |
+| Difficulty monitoring multiple business areas | Integrated Power BI dashboard with KPIs, interactive filters and decision-support matrices. |
 
 ## Project Goal
 
-**Build a unified analytics framework that uses historical warehouse and supplier data to analyse, predict, and optimise product movement, inventory levels, and warehouse performance.**
+**Build a unified analytical framework that uses historical warehouse and supplier data to analyze, predict and improve product movement, inventory planning and warehouse performance.**
 
-The project combines data preparation, exploratory analysis, statistical analysis, machine learning, predictive analytics, and business intelligence to support evidence-based decision-making.
+The project produces decision-support tools and proposed actions; it does not claim that operational improvements have already been implemented or independently verified.
+
+## Key Results at a Glance
+
+| Business indicator | Result |
+|---|---:|
+| Delivered sales revenue (excluding GST) | ₹22.96 billion |
+| Estimated gross profit | ₹4.95 billion |
+| Weighted estimated gross margin | 21.56% |
+| Delivered sales orders | 18,033 |
+| Delivered units sold | 1,234,939 |
+| Products / warehouses / suppliers / customers | 30 / 6 / 8 / 500 |
+| Potential stagnation combinations | 15 |
+| Inventory combinations exceeding recorded maximum stock | 180 of 180 (data-quality concern) |
+| Supplier on-time delivery rate (received orders) | 80.41% |
+| At-risk customers | 150 (30%) |
+| At-risk customer monetary share (including GST) | 32.97% |
+| Q1 2025 forecast demand | 48,511.24 units |
+| Gradient Boosting test WAPE | 13.50% |
+| 12-month Moving Average test WAPE | 13.53% |
+| Combined-stress potential shortage cases | 42 of 180 (23.33%) |
+| Additional modeled buffer units | 234 |
+| Consolidated risk indicators requiring review | 21 of 24 |
+| Strategic recommendations | 16 |
+| Interactive Power BI dashboard pages | 8 |
+
+> Inventory and stockout scenario findings are conditional analytical results. The inventory-scale inconsistency must be investigated before operational inventory or purchasing decisions are made.
 
 ---
 
@@ -52,27 +82,13 @@ The project follows a structured 12-week Data Science roadmap.
 
 - ✅ Week 7 — Supplier Reliability & Risk
 - ✅ Week 8 — Customer Analytics & RFM Segmentation
--     Week 9 — Predictive Analytics: Demand Forecasting, Stockout & Reorder Prediction
+- ✅ Week 9 — Predictive Analytics: Demand Forecasting, Stockout & Reorder Prediction
 
 ### Phase 4 — BI, Strategy & Final Delivery
 
--     Week 10 — BI Dashboard & KPI Framework - Built — Validation Pending
-- ⏳ Week 11 — Anomaly Detection & Strategic Recommendations
-- ⏳ Week 12 — Final Presentation, Documentation & Project Delivery
-
----
-
-## Current Progress
-
-**Latest completed analytical stage:** Week 9 — Predictive Analytics
-
-**Completed weeks:** 9 out of 12
-
-**Overall analytical progress:** 75%
-
-**Completed phases:** 3 out of 4
-
-**Next stage:** Week 10 — Business Intelligence Dashboard & KPI Framework
+- ✅ Week 10 — BI Dashboard & KPI Framework
+- ✅ Week 11 — Anomaly Detection & Strategic Recommendations
+- ✅ Week 12 — Final Presentation, Documentation & Project Delivery
 
 ---
 
@@ -148,7 +164,7 @@ This finding was treated as a data quality concern rather than confirmed operati
 | Medium-Moving | 14 |
 | Slow-Moving | 8 |
 
-Total delivered sales revenue excluding GST was approximately 22.96 billion in dataset currency units.
+Delivered sales revenue excluding GST was ₹22,958,987,430, with estimated gross profit of ₹4,950,006,740 and a weighted estimated gross margin of 21.56%.
 
 ### Week 5 — Inventory Analytics
 
@@ -268,7 +284,7 @@ Eight forecasting approaches were evaluated:
 - Random Forest Regression
 - Gradient Boosting Regression
 
-Chronological training, validation, and testing were implemented to preserve temporal consistency.
+Chronological training, validation (2023), and testing (2024) were implemented to preserve temporal consistency.
 
 ### Model Performance
 
@@ -360,7 +376,7 @@ Four hypothetical operational scenarios were evaluated across 720 observations.
 | Supplier Delay | 1 | 3.74 | 0.56% |
 | Combined Stress | 42 | 212.76 | 23.33% |
 
-The combined stress scenario incorporated a 25% demand increase and an additional seven-day replenishment delay.
+The combined stress scenario incorporated a 25% demand increase and an additional seven-day replenishment delay. The scenarios assess protection at the proposed reorder point, not at the unreliable recorded current-stock balances.
 
 #### Key Risk Findings
 
@@ -381,7 +397,7 @@ Targeted inventory threshold adjustments were developed for vulnerable combinati
 | Maintain Proposed Threshold | 138 | 0 |
 | **Total** | **180** | **234** |
 
-The proposed adjustment of 234 additional buffer units eliminated calculated shortages under the specified combined stress scenario.
+The proposed adjustment of 234 additional buffer units eliminated calculated shortages under the specified combined stress scenario (zero remaining modeled shortage cases).
 
 These adjustments represent hypothetical threshold requirements rather than actual purchase quantities or independently validated stockout prevention.
 
@@ -409,124 +425,6 @@ These adjustments represent hypothetical threshold requirements rather than actu
 - Week 9 sprint report
 
 ---
-
-## Methodological Limitations
-
-The project explicitly recognizes the following analytical limitations:
-
-- Systematic inconsistencies exist between recorded inventory quantities and inventory thresholds.
-- Historical fulfilled sales may exclude unmet customer demand.
-- Relative inventory and warehouse indicators are not validated absolute operational performance measures.
-- Supplier risk classifications are relative analytical assessments.
-- RFM retention classifications are not validated churn probabilities.
-- Machine learning demonstrated only marginal improvement over the statistical forecasting baseline.
-- Forecast test performance represents rolling one-month-ahead forecasting.
-- Recursive three-month forecasting accuracy has not been independently established.
-- Warehouse forecasts depend on historical demand allocation.
-- Reliable stockout classification labels were unavailable.
-- Safety-stock calculations assume fixed product lead times.
-- Scenario-based shortage exposure does not represent actual stockout probabilities.
-- Proposed inventory threshold adjustments do not incorporate formal cost optimization.
-- Actual replenishment quantities require verified inventory positions.
-
-These limitations are documented to ensure transparent and responsible interpretation of analytical results.
-
----
-
-## Business Value
-
-The integrated analytical framework supports:
-
-- Product performance monitoring
-- Inventory management and movement analysis
-- Warehouse operational benchmarking
-- Supplier reliability assessment
-- Customer segmentation and retention planning
-- Demand forecasting
-- Scenario-based inventory risk assessment
-- Replenishment planning
-- Strategic operational decision-making
-
----
-
-## Tools and Technologies
-
-| Technology | Application |
-|---|---|
-| Python | Data analysis and predictive modelling |
-| JupyterLab | Interactive analytical development |
-| Pandas | Data cleaning, integration and transformation |
-| NumPy | Numerical calculations |
-| Matplotlib | Data visualization |
-| Scikit-learn | Machine learning and model evaluation |
-| Joblib | Trained model preservation |
-| JSON | Model metadata and configuration |
-| Git | Version control |
-| GitHub | Repository management and documentation |
-| Power BI | Upcoming dashboard development |
-
----
-
-## Repository Structure
-
-```text
-heavy-supplier-inventory-warehouse-analytics/
-│
-├── data/
-│   ├── processed/
-│   ├── analysis_ready/
-│   ├── week4_product_analysis/
-│   ├── week5_inventory_analysis/
-│   ├── week6_warehouse_analysis/
-│   ├── week7_supplier_analysis/
-│   ├── week8_customer_analysis/
-│   └── week9_predictive_analytics/
-│
-├── notebooks/
-│   └── 09_predictive_analytics.ipynb
-│
-├── docs/
-│   └── sprint_logs/
-│       ├── week_01.md
-│       ├── week_02.md
-│       ├── week_03.md
-│       ├── week_04.md
-│       ├── week_05.md
-│       ├── week_06.md
-│       ├── week_07.md
-│       ├── week_08.md
-│       └── week_09.md
-│
-├── models/
-│   └── week9_forecasting/
-│       ├── gradient_boosting_forecast.joblib
-│       ├── forecast_history.csv
-│       ├── model_metadata.json
-│       └── requirements.txt
-│
-├── dashboards/
-├── reports/
-├── presentation/
-├── images/
-│
-└── README.md
-```
-
-The notebooks directory also contains the analytical notebooks developed during previous weeks.
-
-## Weekly Sprint Documentation
-
-Detailed weekly activities, methodologies, findings, challenges, and deliverables are documented in the sprint logs.
-
-- [Week 1 — Data Understanding & Profiling](docs/sprint_logs/week_01.md)
-- [Week 2 — Data Cleaning & Validation](docs/sprint_logs/week_02.md)
-- [Week 3 — Data Integration & Feature Engineering](docs/sprint_logs/week_03.md)
-- [Week 4 — Product Performance Analysis](docs/sprint_logs/week_04.md)
-- [Week 5 — Inventory Analytics](docs/sprint_logs/week_05.md)
-- [Week 6 — Warehouse Analytics](docs/sprint_logs/week_06.md)
-- [Week 7 — Supplier Reliability & Risk](docs/sprint_logs/week_07.md)
-- [Week 8 — Customer Analytics & RFM Segmentation](docs/sprint_logs/week_08.md)
-- [Week 9 — Predictive Analytics](docs/sprint_logs/week_09.md)
 
 ## Week 10 — Power BI Dashboard Development
 
@@ -587,9 +485,12 @@ The dashboard incorporates the following reference results from the previous Pyt
 
 ### Validation Status
 
-Dashboard construction and basic slicer functionality have been completed. Comprehensive DAX measure validation, visual aggregation verification, numerical reconciliation, tooltip verification, and advanced drill-through refinement remain pending.
+The seven original dashboard pages were built and their relevant slicers and reset functionality were tested. Week 11 added an eighth risk analytics page; Week 12 included a targeted review of dashboard KPIs and visuals against analytical results. The final review should not be interpreted as an exhaustive audit of every DAX measure, tooltip, aggregation, or drill-through configuration.
 
 The Q1 2025 demand forecasts represent a historical forecasting exercise. Inventory recommendations and stockout scenarios are conditional analytical outputs rather than guaranteed operational outcomes.
+
+
+---
 
 ## Week 11 — Anomaly Detection and Risk Analytics
 
@@ -622,11 +523,11 @@ The Q1 2025 demand forecasts represent a historical forecasting exercise. Invent
 
 - Statistical anomaly detection using IQR and rolling Z-scores.
 - Machine learning anomaly detection using Isolation Forest.
-- Consolidated risk register containing 24 risk indicators.
+- Consolidated risk register containing 24 risk indicators: 21 requiring review, including 7 critical/high-priority indicators.
 - 16 strategic recommendations and associated monitoring KPIs.
 - Proposed 90-day business improvement roadmap.
 - 123 analytical CSV outputs.
-- 72 Power BI reference benchmarks covering 62 measures.
+- 72 Power BI reference benchmark records covering 62 unique measures; all 7 benchmark-generation validation checks passed.
 - Risk & Anomaly Analytics dashboard page.
 
 ### Project Files
@@ -637,35 +538,223 @@ The Q1 2025 demand forecasts represent a historical forecasting exercise. Invent
 
 ### Limitations
 
-Statistical and machine learning anomaly candidates represent
-observations requiring investigation rather than confirmed
-business errors or fraudulent activities.
+Statistical and machine-learning anomaly candidates represent observations requiring investigation rather than confirmed business errors or fraudulent activities. The Isolation Forest sales-order candidate rate was guided by a 1% contamination setting, not a measured rate of fraud.
 
 Stockout scenarios represent hypothetical planning conditions,
 and the proposed recommendations have not been implemented
 or evaluated in a live business environment.
 
+---
 
-## Project Status
+## Week 12 — Final Validation, Documentation & Project Delivery
 
-### Current Project Status
+Week 12 consolidated all analytical phases into the final project package and focused on reviewing the business findings, communicating the proposed solutions and preparing the internship deliverables.
 
-- Weeks 1–9: Completed
-- Week 10: Power BI Dashboard Development — Completed
-- Week 11: Anomaly Detection and Risk Analytics — Completed
-- Week 12: Final Validation, Documentation and Project Delivery — Upcoming
+### Final Accomplishments
 
-### Development Progress
+- Reviewed the analytical results and key dashboard KPIs using the reference outputs generated during earlier weeks.
+- Reviewed all eight Power BI dashboard pages and confirmed the relevant slicer interactions and reset functionality.
+- Finalized the overall business problem, analytical solutions, findings, recommendations and methodological limitations.
+- Prepared final project reporting, technical documentation and a presentation covering the business problem, analytical approach, principal findings and proposed solutions.
+- Updated the project README and completed the Week 12 sprint documentation.
 
-- Planned weekly development: 11 of 12 weeks (91.67%)
-- Power BI dashboard pages: 8
-- DAX measures: 77
-- Comprehensive dashboard and DAX validation: Pending Week 12
+### Final Power BI Report
 
-### Next Steps
+| Page | Decision-support focus |
+|---|---|
+| Executive Overview | Revenue, estimated profit, orders and key business insights |
+| Product Performance | Product profitability, ABC segmentation and movement priorities |
+| Inventory Health | Stock movements, potential stagnation and inventory data-quality concerns |
+| Warehouse Efficiency | Throughput, productivity, cost ratios and relative bottlenecks |
+| Supplier Performance | On-time delivery, lead time, procurement dependency and supplier risk |
+| Customer Analytics | RFM segments, customer value and retention priorities |
+| Predictive Analytics | Historical demand forecasting, model comparison, stockout scenarios and replenishment planning |
+| Risk & Anomaly Analytics | Consolidated risk indicators, priority distribution and strategic actions |
 
-- Validate DAX calculations and KPI accuracy.
-- Review visual fields, aggregations, and tooltips.
-- Verify slicers, filter contexts, navigation, and drill-through.
-- Complete final project documentation and presentation.
-- Prepare the final internship submission.
+The final report contains eight interactive pages and 77 DAX measures, as recorded in the project documentation. Week 10 model and query counts describe the initial seven-page build; they are not claimed to be the final model counts.
+
+### Final Deliverables
+
+- [Interactive Power BI report (.pbix)](dashboards/Heavy_Supplier_Inventory_Warehouse_Analytics.pbix)
+- [Final project report](docs/final_project_report.md)
+- [Technical documentation](docs/technical_documentation.md)
+- [Final project presentation (.pptx)](docs/Heavy_Supplier_Inventory_Warehouse_Analytics_Final_Presentation.pptx)
+- [Week 12 sprint report](docs/sprint_logs/week_12.md)
+- Analytical notebooks, exported CSV results, trained forecasting model and supporting model files.
+
+The 72 Week 11 reference benchmark records form a reproducible comparison resource for 62 unique measures. Their seven successful checks concern the benchmark generation process. Week 12's visual review was targeted rather than a full, record-by-record audit of every benchmark or measure.
+
+---
+
+## Strategic Business Recommendations
+
+| Priority | Recommended action | Evidence or rationale |
+|---|---|---|
+| Immediate | Validate inventory quantities, units of measure and stock thresholds before valuing excess stock or changing purchases. | All 180 inventory combinations exceed recorded maximum stock. |
+| High | Review strategically important stagnation cases and align product stocking with actual movement. | 15 potential stagnation cases, including 11 flagged for high-priority stock review. |
+| High | Investigate Chennai and Kolkata stress exposure and evaluate targeted buffer adjustments. | 42 combined-stress shortage cases, 20 involving high-criticality products; 234 additional buffer units in the modeled plan. |
+| High | Investigate recurring supplier delivery risks and monitor actual lead time. | 80.41% on-time delivery among received purchase orders; 15.10% received late. |
+| High | Prioritize retention outreach for at-risk high-value customers. | 150 at-risk customers account for 32.97% of historical customer monetary value. |
+| Medium | Investigate Delhi Central's relative sales density and review warehouse operating benchmarks. | Week 11 comparative efficiency review identified Delhi Central; earlier benchmarking identified multiple bottleneck signals. |
+| Medium | Monitor forecast error by product and retain simpler forecasting benchmarks. | 12-month Moving Average was better for 13 products; Gradient Boosting's aggregate advantage was marginal. |
+| Ongoing | Investigate anomaly candidates and maintain the risk register and monitoring KPIs. | 24 consolidated indicators, 21 requiring review and 16 strategic recommendations. |
+
+These are selected actions from the broader documented recommendation framework. Proposed buffers are conditional threshold adjustments, not purchase orders or a guarantee of future stock availability.
+
+## Methodological Limitations
+
+The project explicitly recognizes the following analytical limitations:
+
+- Systematic inconsistencies exist between recorded inventory quantities and inventory thresholds.
+- Historical fulfilled sales may exclude unmet customer demand.
+- Ambiguous invoice/payment identifiers constrain certain financial reconciliation activities.
+- Delivered sales revenue excludes GST, while RFM monetary value includes GST; the measures have different definitions.
+- Relative inventory and warehouse indicators are not validated absolute operational performance measures.
+- Supplier risk classifications are relative analytical assessments.
+- RFM retention classifications are not validated churn probabilities.
+- Machine learning demonstrated only marginal improvement over the statistical forecasting baseline.
+- Forecast test performance represents rolling one-month-ahead forecasting.
+- Recursive three-month forecasting accuracy has not been independently established.
+- Warehouse forecasts depend on historical demand allocation.
+- Reliable stockout classification labels were unavailable.
+- Safety-stock calculations assume fixed product lead times.
+- Scenario-based shortage exposure does not represent actual stockout probabilities.
+- Proposed inventory threshold adjustments do not incorporate formal cost optimization.
+- Actual replenishment quantities require verified inventory positions.
+- Anomaly flags are review candidates rather than confirmed errors, fraud, or future risk probabilities.
+- The proposed business recommendations have not been implemented or experimentally evaluated.
+
+These limitations are documented to ensure transparent and responsible interpretation of analytical results.
+
+---
+
+## Business Value
+
+The integrated analytical framework supports:
+
+- Product performance monitoring
+- Inventory management and movement analysis
+- Warehouse operational benchmarking
+- Supplier reliability assessment
+- Customer segmentation and retention planning
+- Demand forecasting
+- Scenario-based inventory risk assessment
+- Replenishment planning
+- Strategic operational decision-making
+
+---
+
+## Tools and Technologies
+
+| Technology | Application |
+|---|---|
+| Python | Data analysis and predictive modelling |
+| JupyterLab | Interactive analytical development |
+| Pandas | Data cleaning, integration and transformation |
+| NumPy | Numerical calculations |
+| Matplotlib | Data visualization |
+| Scikit-learn | Machine learning and model evaluation |
+| Joblib | Trained model preservation |
+| JSON | Model metadata and configuration |
+| Git | Version control |
+| GitHub | Repository management and documentation |
+| Power BI | Interactive business intelligence, reports and KPI monitoring |
+| Power Query | Data transformation and preparation |
+| DAX | Analytical measures and filter-context calculations |
+
+---
+
+## Repository Structure
+
+The following summarizes the principal project folders and final deliverables.
+
+```text
+heavy-supplier-inventory-warehouse-analytics/
+├── data/
+│   ├── processed/
+│   ├── analysis_ready/
+│   ├── week4_product_analysis/
+│   ├── week5_inventory_analysis/
+│   ├── week6_warehouse_analysis/
+│   ├── week7_supplier_analysis/
+│   ├── week8_customer_analysis/
+│   ├── week9_predictive_analytics/
+│   └── week11_risk_analytics/
+├── notebooks/
+│   ├── 09_predictive_analytics.ipynb
+│   └── 11_anomaly_detection_risk_analytics.ipynb
+├── docs/
+│   ├── sprint_logs/
+│   │   ├── week_01.md
+│   │   ├── week_02.md
+│   │   ├── week_03.md
+│   │   ├── week_04.md
+│   │   ├── week_05.md
+│   │   ├── week_06.md
+│   │   ├── week_07.md
+│   │   ├── week_08.md
+│   │   ├── week_09.md
+│   │   ├── week_10.md
+│   │   ├── week_11.md
+│   │   └── week_12.md
+│   ├── final_project_report.md
+│   ├── technical_documentation.md
+│   └── Heavy_Supplier_Inventory_Warehouse_Analytics_Final_Presentation.pptx
+├── models/
+│   └── week9_forecasting/
+│       ├── gradient_boosting_forecast.joblib
+│       ├── forecast_history.csv
+│       ├── model_metadata.json
+│       └── requirements.txt
+├── dashboards/
+│   └── Heavy_Supplier_Inventory_Warehouse_Analytics.pbix
+├── reports/
+├── presentation/
+├── images/
+└── README.md
+```
+
+The notebooks directory also contains the analytical notebooks developed during earlier weeks. The tree highlights key deliverables rather than listing every exported dataset.
+
+## Weekly Sprint Documentation
+
+Detailed weekly activities, methodologies, findings, challenges, and deliverables are documented in the sprint logs.
+
+- [Week 1 — Data Understanding & Profiling](docs/sprint_logs/week_01.md)
+- [Week 2 — Data Cleaning & Validation](docs/sprint_logs/week_02.md)
+- [Week 3 — Data Integration & Feature Engineering](docs/sprint_logs/week_03.md)
+- [Week 4 — Product Performance Analysis](docs/sprint_logs/week_04.md)
+- [Week 5 — Inventory Analytics](docs/sprint_logs/week_05.md)
+- [Week 6 — Warehouse Analytics](docs/sprint_logs/week_06.md)
+- [Week 7 — Supplier Reliability & Risk](docs/sprint_logs/week_07.md)
+- [Week 8 — Customer Analytics & RFM Segmentation](docs/sprint_logs/week_08.md)
+- [Week 9 — Predictive Analytics](docs/sprint_logs/week_09.md)
+- [Week 10 — BI Dashboard & KPI Framework](docs/sprint_logs/week_10.md)
+- [Week 11 — Anomaly Detection & Strategic Recommendations](docs/sprint_logs/week_11.md)
+- [Week 12 — Final Validation, Documentation & Project Delivery](docs/sprint_logs/week_12.md)
+
+---
+
+## How to Explore the Project
+
+1. Read the project overview and final report for the business findings and proposed actions.
+2. Open the Power BI report in Power BI Desktop to explore the eight dashboard pages and their relevant filters.
+3. Review the sprint logs for each analytical phase and the notebooks for the calculation methodology.
+4. To reproduce forecasting, use the saved model metadata and dependency file together with the historical forecast context and predictive analytics notebook. Adjust local file paths to your environment where needed.
+5. Treat scenario outputs, relative risk assessments and data-quality flags as decision-support evidence requiring operational review.
+
+---
+
+## Project Completion
+
+| Deliverable | Status |
+|---|---|
+| Weeks 1–12 analytical development and documentation | Complete |
+| Forecasting model and supporting analytical outputs | Complete |
+| Eight-page Power BI report | Complete |
+| Final report, technical documentation and presentation | Prepared |
+| Targeted dashboard review | Complete; not an exhaustive DAX audit |
+| Final repository commit/push and internship submission | Pending |
+
+This project was developed as part of the CadetX Data Science internship and demonstrates an integrated approach to supply chain data preparation, business analytics, machine learning, risk assessment and business intelligence.
+
